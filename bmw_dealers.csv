@@ -1,227 +1,229 @@
 name,country,state,dealer_code,phone,street,city,zip,lat,lng,url
-BMW of Anchorage,U.S,AK,28786,(877) 583-5028,6115 Old Seward Hwy,Anchorage,99518-1804,61.217330720098374, -149.86966354806648,https://www.bmwofanchorage.com
-BMW of Montgomery,U.S,AL,xxxx,(800) 996-9705,731 Eastern Boulevard,Montgomery,36117-1998,32.369454491074386, -86.20875043241435,https://www.bmwofmontgomery.com/
-BMW of Birmingham,U.S,AL,21851,(205) 443-8698,1000 Tom Williams Way,Irondale,35210-3451,33.5222139818395, -86.66341031702339,https://www.birminghambmw.com/
-Century BMW of Huntsville,U.S,AL,xxxx,(256) 536-3800,3810 University Dr NW,Huntsville,35816-3142,34.735790238296794, -86.62561324437355,https://www.centurybmwhuntsville.com/
-BMW of Tuscaloosa,U.S,AL,xxxx,(205) 345-9811,3537 Skyland Blvd E,Tuscaloosa,35405-4557,33.16921958691988, -87.4909135170378,https://www.bmwoftuscaloosa.com/
-BMW of Mobile,U.S,AL,xxxx,(251) 476-2550,3025 Government Boulevard,Mobile,36606-2610,30.65554772297209, -88.11512886316984,https://www.bmwofmobile.com/
-BMW of Little Rock,U.S,AR,xxxx,(501) 224-3200,4621 Colonel Glenn Plaza Dr,Little Rock,72210-2861,34.7135525725245, -92.40469425930152,https://www.bmwoflittlerock.com/
-BMW of Northwest Arkansas,U.S,AR,31833,(888) 571-7341,2500 SE Moberly Ln,Bentonville,72712,36.34590309020861, -94.18444784232776,https://www.bmwofnwa.com/
-BMW Tucson,U.S,AZ,32082,(520) 549-2167,855 W Wetmore Rd,Tucson,85705,32.28589686893269, -110.98611759194274,https://www.bmwoftucson.com/
-Chapman BMW Chandler,U.S,AZ,10729,(480) 344-4269,7455 W Orchid Ln,Chandler,85226,33.32273367166705, -111.97103550353992,https://www.chapmanbmwchandler.com/
-Chapman BMW On Camelback,U.S,AZ,10729,(602) 308-4269,1127 E Camelback Rd,Phoenix,85014,33.51047883881075, -112.0622634188768,https://www.chapmanbmwoncamelback.com/
-Arrowhead BMW,U.S,AZ,46886,(833) 700-1269,19205 N Loop 101 Frontage Rd,Glendale,85308,33.65901633694175, -112.23400127283719,https://www.arrowheadbmw.com/
-BMW North Scottsdale,U.S,AZ,20741,(877) 705-3224,18018 N Scottsdale Rd,Phoenix,85054,33.649116734742876, -111.92643564770707,https://www.bmwnorthscottsdale.com/
-Irvine BMW,U.S,CA,21188,(949) 649-8787,9881 Research Dr,Irvine,92618,33.63165793337103, -117.72569990352727,https://www.irvinebmw.com/
-Savage BMW,U.S,CA,34821,(909) 390-7888,1301 Auto Center Dr,Ontario,91761,34.04937539877247, -117.5458665151488,https://www.bmwofontario.com/
-BMW of Ontario,U.S,CA,34821,(909) 390-7888,1301 Auto Center Dr,Ontario,91761,34.04937539877247, -117.5458665151488,https://www.bmwofontario.com/
-BMW of Riverside,U.S,CA,40335,(951) 373-5000,3060 Adams St,Riverside,92504,33.923328733904654, -117.41690484399014,https://www.bmwofriverside.com/
-BMW Encinitas,U.S,CA,30956,(760) 753-6301,1302 Encinitas Blvd,Encinitas,92024,33.04657676205459, -117.26326051267236,https://www.autonation.com/
+BMW of Anchorage,U.S,AK,28786,(877) 583-5028,6115 Old Seward Hwy,Anchorage,99518-1804,61.217330720098374,-149.86966354806648,https://www.bmwofanchorage.com
+BMW of Montgomery,U.S,AL,xxxx,(800) 996-9705,731 Eastern Boulevard,Montgomery,36117-1998,32.369454491074386,-86.20875043241435,https://www.bmwofmontgomery.com/
+BMW of Birmingham,U.S,AL,21851,(205) 443-8698,1000 Tom Williams Way,Irondale,35210-3451,33.5222139818395,-86.66341031702339,https://www.birminghambmw.com/
+Century BMW of Huntsville,U.S,AL,xxxx,(256) 536-3800,3810 University Dr NW,Huntsville,35816-3142,34.735790238296794,-86.62561324437355,https://www.centurybmwhuntsville.com/
+BMW of Tuscaloosa,U.S,AL,xxxx,(205) 345-9811,3537 Skyland Blvd E,Tuscaloosa,35405-4557,33.16921958691988,-87.4909135170378,https://www.bmwoftuscaloosa.com/
+BMW of Mobile,U.S,AL,xxxx,(251) 476-2550,3025 Government Boulevard,Mobile,36606-2610,30.65554772297209,-88.11512886316984,https://www.bmwofmobile.com/
+BMW of Little Rock,U.S,AR,xxxx,(501) 224-3200,4621 Colonel Glenn Plaza Dr,Little Rock,72210-2861,34.7135525725245,-92.40469425930152,https://www.bmwoflittlerock.com/
+BMW of Northwest Arkansas,U.S,AR,31833,(888) 571-7341,2500 SE Moberly Ln,Bentonville,72712,36.34590309020861,-94.18444784232776,https://www.bmwofnwa.com/
+BMW Tucson,U.S,AZ,32082,(520) 549-2167,855 W Wetmore Rd,Tucson,85705,32.28589686893269,-110.98611759194274,https://www.bmwoftucson.com/
+Chapman BMW Chandler,U.S,AZ,10729,(480) 344-4269,7455 W Orchid Ln,Chandler,85226,33.32273367166705,-111.97103550353992,https://www.chapmanbmwchandler.com/
+Chapman BMW On Camelback,U.S,AZ,10729,(602) 308-4269,1127 E Camelback Rd,Phoenix,85014,33.51047883881075,-112.0622634188768,https://www.chapmanbmwoncamelback.com/
+Arrowhead BMW,U.S,AZ,46886,(833) 700-1269,19205 N Loop 101 Frontage Rd,Glendale,85308,33.65901633694175,-112.23400127283719,https://www.arrowheadbmw.com/
+BMW North Scottsdale,U.S,AZ,20741,(877) 705-3224,18018 N Scottsdale Rd,Phoenix,85054,33.649116734742876,-111.92643564770707,https://www.bmwnorthscottsdale.com/
+Irvine BMW,U.S,CA,21188,(949) 649-8787,9881 Research Dr,Irvine,92618,33.63165793337103,-117.72569990352727,https://www.irvinebmw.com/
+Savage BMW,U.S,CA,34821,(909) 390-7888,1301 Auto Center Dr,Ontario,91761,34.04937539877247,-117.5458665151488,https://www.bmwofontario.com/
+BMW of Ontario,U.S,CA,34821,(909) 390-7888,1301 Auto Center Dr,Ontario,91761,34.04937539877247,-117.5458665151488,https://www.bmwofontario.com/
+BMW of Riverside,U.S,CA,40335,(951) 373-5000,3060 Adams St,Riverside,92504,33.923328733904654,-117.41690484399014,https://www.bmwofriverside.com/
+BMW Encinitas,U.S,CA,30956,(760) 753-6301,1302 Encinitas Blvd,Encinitas,92024,33.04657676205459,-117.26326051267236,https://www.autonation.com/
 BMW of Vista,U.S,CA,44610,(760) 305-5770,1715 Hacienda Dr,Vista,92081,33.179291,-117.239685,
-BMW of San Diego,U.S,CA,24335,(858) 560-5050,5090 Kearny Mesa Rd,San Diego,92111,32.82852762822794, -117.1441663900683,https://www.bmwofsandiego.com/
-BMW of Murrieta,U.S,CA,35744,(951) 249-8000,41430 Auto Mall Pkwy,Murrieta,92562,33.52945379392777, -117.17041885935082,https://www.bmwofmurrieta.com/
-BMW of Escondido,U.S,CA,51458,(760) 745-3000,1557 Auto Park Way N,Escondido,92029,33.11647551143201, -117.10923544402318,https://www.bmwofescondido.com/
-BMW of El Cajon,U.S,CA,32467,(619) 442-8888,720 El Cajon Blvd,El Cajon,92020,32.78791382301965, -116.97584937472548,https://www.bmwofelcajon.com/
-BMW of Palm Springs,U.S,CA,44427,(760) 324-7071,3737 E Palm Canyon Dr,Palm Springs,92264-5205,33.795187209402485, -116.50444440352042,https://www.bmwofpalmsprings.com
-BMW of Humboldt Bay,U.S,CA,29869,(707) 839-4269,1795 Central Ave,McKinleyville,95519,40.938070781067594, -124.10015247436247,https://www.bmwofhumboldtbay.com/
-BMW of Visalia,U.S,CA,86335,(559) 732-4700,3365 N Demaree St,Visalia,93291,36.32979977009315, -119.39576990155952,https://www.bmwofvisalia.com/
-BMW Concord,U.S,CA,4497,(925) 682-3577,1967 Market St,Concord,37.97545786226334, -122.0445701051912,https://www.bmwconcord.com/
-Hansel BMW of Santa Rosa,U.S,CA,23779,(707) 578-4717,2925 Corby Ave,Santa Rosa,95407,38.40647244888878, -122.71705850146589,https://www.hanselbmwofsantarosa.com/
-Valley BMW,U.S,CA,21616,(209) 575-0269,4725 McHenry Ave,Modesto,95356,37.70840210703153, -120.99595597451457,https://www.valley-bmw.com/
-Crevier BMW,U.S,CA,36721,(657) 231-5040,1500 Auto Mall Dr,Santa Ana,92705,33.72793981035908, -117.83784750352335,https://www.crevierbmw.com/
-Niello BMW Sacramento,U.S,CA,4618,(916) 486-1011,2020 Fulton Ave,Sacramento,95825,38.60215318592758, -121.40073041680132,https://bmw.niello.com/
-BMW of Roseville,U.S,CA,4923,(916) 790-1990,110 Automall Dr,Roseville,95661,38.75151138315041, -121.25553794933603,https://www.bmwofroseville.com/
-BMW of Chico,U.S,CA,42367,(530) 893-1300,2520 Cohasset Rd,Chico,95973,39.78743735761354, -121.88943105722066,https://www.bmwofchico.com/
-BMW Fresno,U.S,CA,39315,(559) 447-6700,7171 N Palm Ave,Fresno,93650,36.8404007456713, -119.80893820165815,https://www.bmwfresno.com/
-Sterling BMW Newport Beach,U.S,CA,86513,(949) 645-5900,3000 W Coast Hwy,Newport Beach,92663,33.62148758414649, -117.92588604782276,https://www.sterlingbmw.com/
+BMW of San Diego,U.S,CA,24335,(858) 560-5050,5090 Kearny Mesa Rd,San Diego,92111,32.82852762822794,-117.1441663900683,https://www.bmwofsandiego.com/
+BMW of Murrieta,U.S,CA,35744,(951) 249-8000,41430 Auto Mall Pkwy,Murrieta,92562,33.52945379392777,-117.17041885935082,https://www.bmwofmurrieta.com/
+BMW of Escondido,U.S,CA,51458,(760) 745-3000,1557 Auto Park Way N,Escondido,92029,33.11647551143201,-117.10923544402318,https://www.bmwofescondido.com/
+BMW of El Cajon,U.S,CA,32467,(619) 442-8888,720 El Cajon Blvd,El Cajon,92020,32.78791382301965,-116.97584937472548,https://www.bmwofelcajon.com/
+BMW of Palm Springs,U.S,CA,44427,(760) 324-7071,3737 E Palm Canyon Dr,Palm Springs,92264-5205,33.795187209402485,-116.50444440352042,https://www.bmwofpalmsprings.com
+BMW of Humboldt Bay,U.S,CA,29869,(707) 839-4269,1795 Central Ave,McKinleyville,95519,40.938070781067594,-124.10015247436247,https://www.bmwofhumboldtbay.com/
+BMW of Visalia,U.S,CA,86335,(559) 732-4700,3365 N Demaree St,Visalia,93291,36.32979977009315,-119.39576990155952,https://www.bmwofvisalia.com/
+BMW Concord,U.S,CA,4497,(925) 682-3577,1967 Market St,Concord,,37.97545786226334,-122.0445701051912,https://www.bmwconcord.com/
+Hansel BMW of Santa Rosa,U.S,CA,23779,(707) 578-4717,2925 Corby Ave,Santa Rosa,95407,38.40647244888878,-122.71705850146589,https://www.hanselbmwofsantarosa.com/
+Valley BMW,U.S,CA,21616,(209) 575-0269,4725 McHenry Ave,Modesto,95356,37.70840210703153,-120.99595597451457,https://www.valley-bmw.com/
+Crevier BMW,U.S,CA,36721,(657) 231-5040,1500 Auto Mall Dr,Santa Ana,92705,33.72793981035908,-117.83784750352335,https://www.crevierbmw.com/
+Niello BMW Sacramento,U.S,CA,4618,(916) 486-1011,2020 Fulton Ave,Sacramento,95825,38.60215318592758,-121.40073041680132,https://bmw.niello.com/
+BMW of Roseville,U.S,CA,4923,(916) 790-1990,110 Automall Dr,Roseville,95661,38.75151138315041,-121.25553794933603,https://www.bmwofroseville.com/
+BMW of Chico,U.S,CA,42367,(530) 893-1300,2520 Cohasset Rd,Chico,95973,39.78743735761354,-121.88943105722066,https://www.bmwofchico.com/
+BMW Fresno,U.S,CA,39315,(559) 447-6700,7171 N Palm Ave,Fresno,93650,36.8404007456713,-119.80893820165815,https://www.bmwfresno.com/
+Sterling BMW Newport Beach,U.S,CA,86513,(949) 645-5900,3000 W Coast Hwy,Newport Beach,92663,33.62148758414649,-117.92588604782276,https://www.sterlingbmw.com/
 BMW of Fairfield,U.S,CA,47859,(707) 402-1599,2855 Auto Mall Pkwy,Fairfield,94533,38.259079,-122.060402,https://www.bmwfairfield.com/
-BMW of Monrovia,U.S,CA,31642,(626) 358-4269,1425 S Mountain Ave,Monrovia,91016,34.1373576833138, -117.98693514232885,https://www.bmwofmonrovia.net/
-Valencia BMW,U.S,CA,22180,(661) 254-8000,23435 Valencia Blvd,Valencia,91355,34.42107787993354, -118.54889998826944,https://www.valenciabmw.com/
-Bob Smith BMW,U.S,CA,4637,(818) 346-3144,24500 Calabasas Rd,Calabasas,91302,34.14956293058092, -118.66127135944511,https://bobsmithbmw.com/
-Rusnak BMW,U.S,CA,86846,(805) 496-6500,3645 Auto Mall Dr,Thousand Oaks,91362,34.16299627844229, -118.83108719012922,https://www.rusnakbmw.com/
-BMW of Camarillo/Steve Thomas BMW,U.S,CA,17990,(805) 482-8878,411 Daily Dr,Camarillo,93010,34.2199741604052, -119.06433279012693,https://www.bmwofcamarillo.com/
-BMW of Bakersfield,U.S,CA,24781,(661) 396-4040,5400 Gasoline Alley Dr,Bakersfield,93313,35.30482733536447, -119.03430091534234,https://www.bmwofbakersfield.com/
-BMW Santa Barbara,U.S,CA,26718,(805) 682-2000,402 S Hope Ave,Santa Barbara,93105,34.43410059792072, -119.74622788826882,https://www.bmwsantabarbara.com/
-BMW of Santa Maria,U.S,CA,65734,(805) 614-0306,2150 S College Dr,Santa Maria,93455,34.92198402673174, -120.42429241153665,https://www.bmwsm.com/
-BMW of San Luis Obispo,U.S,CA,22820,(805) 543-4423,1401 Calle Joaquin,San Luis Obispo,35.2513717481605, -120.67963673850916,https://www.bmwofslo.com/
-Santa Monica BMW,U.S,CA,4660,(310) 829-3535,1127 Santa Monica Blvd,Santa Monica,90401,34.02285740986545, -118.48814221712155,https://www.smbmw.com/
-BMW of San Francisco,U.S,CA,49544,(415) 551-2639,1675 Howard St,San Francisco,94103,37.770845168757226, -122.41685008997231,https://www.bmwsf.com/
-East Bay BMW,U.S,CA,10731,(888) 593-7018,4350 Rosewood Dr,Pleasanton,94588,37.69987556169144, -121.8765199727842,https://www.eastbaybmw.com/
-BMW of Buena Park,U.S,CA,47046,(714) 598-3738,6750 Auto Center Dr,Buena Park,90621,33.8623401902663, -117.98857882082642,https://www.bmwbuenapark.com/
-BMW of Fremont,U.S,CA,24856,(510) 224-4820,5720 Cushing Pkwy,Fremont,94538,37.499015697760605, -121.97527238813554,https://www.bmwoffremont.com/
-BMW of Mountain View,U.S,CA,21618,(650) 943-1000,150 E El Camino Real,Mountain View,94040,37.3808633814288, -122.0715093746477,https://www.bmwofmountainview.com/
-Peter Pan BMW,U.S,CA,32652,(650) 349-9077,1625 Adrian Rd,Burlingame,94010,37.543405949364136, -122.30301281512007,https://www.peterpanbmw.com/
-Weatherford BMW of Berkley,U.S,CA,4514,(510) 654-8280,735 Ashby Ave,Berkeley,94710,37.8505247766516, -122.29448794394169,https://www.weatherfordbmw.com/
-BMW of San Rafael,U.S,CA,42869,(415) 482-2000,1599 Francisco Blvd E,San Rafael,94901,37.95146773278675, -122.49470943044389,https://www.bmwofsanrafael.com/
-Stevens Creek BMW,U.S,CA,22083,(408) 249-9070,4343 Stevens Creek Blvd,Santa Clara,95051,37.32419819443075, -121.97806666300612,https://www.stevenscreekbmw.com/
-BMW of Sherman Oaks,U.S,CA,47724,(818) 907-9995,5201 Van Nuys Blvd,Sherman Oaks,91401,34.165509972626154, -118.44925594834982,https://www.bmwshermanoaks.com/
-BMW of Monterey,U.S,CA,30822,(866) 299-5459,1 Geary Plaza,Seaside,93955,36.61455958253676, -121.84321765564117,https://www.bmwmonterey.com/
-Century West BMW,U.S,CA,20268,(818) 432-5800,4245 Lankershim Blvd,North Hollywood,91602,34.14719519825643, -118.36418916129449,https://www.centurywestbmw.com/
-McKenna BMW Norwalk,U.S,CA,96733,(562) 868-3233,10900 Firestone Blvd,Norwalk,90650,33.92311889975542, -118.10221695945454,https://www.mckennabmw.com/
-New Century BMW,U.S,CA,17966,(626) 570-8444,1139 W Main St,Alhambra,91801,34.09190867278375, -118.1349813766391,https://www.newcenturybmw.com/
-Long Beach BMW,U.S,CA,31643,(562) 427-5494,1660 E Spring St,Signal Hill,90755,33.811097445393294, -118.17094590548629,https://www.longbeachbmw.com/
-BMW of Downtown Los Angeles/Nick Alexander Imports,U.S,CA,4942,(323) 583-1901,6333 S Alameda St,Los Angeles,90001,33.98264949119104, -118.23662675205568,https://www.bmwdtla.com/
-BMW of San Francisco,U.S,CA,49544,(628) 221-7930,1675 Howard St,San Francisco,94103,37.77080276480308, -122.41675353045204,https://www.bmwsf.com/
-Beverly Hills BMW,U.S,CA,21390,(310) 358-7800,5070 Wilshire Blvd,Los Angeles,90036,34.06205453544053, -118.34009806129791,https://www.bmwofbeverlyhills.com/
-Pacific BMW,U.S,CA,76837,(818) 246-5600,800 S Brand Blvd,Glendale,91204,34.1374063376307, -118.25449738828127,https://www.pacificbmw.com/
-South Bay BMW,U.S,CA,41903,(310) 939-7300,18800 Hawthorne Blvd,Torrance,90504,33.86052563873095, -118.35117301158098,https://www.southbaybmw.com/
-Winslow BMW of Colorado Springs,U.S,CO,16418,(719) 473-1373,730 N Circle Dr,Colorado Springs,80909,38.91316641124938, -104.81452434574187,https://www.winslowbmw.com/
-Schomp BMW of Highlands Ranch,U.S,CO,5042,(303) 471-3772,1190 Plum Valley Ln,Highlands Ranch,80129,39.56045765745208, -105.0017875518084,https://schompbmw.com/
-BMW of Denver Downtown,U.S,CO,39314,(303) 759-4646,1040 S Colorado Blvd,Denver,80246,39.69775905761017, -104.93958868661126,https://www.bmwofdenverdowntown.com/
-Gebhardt BMW,U.S,CO,5080,(720) 974-1000,4740 Valmont Rd,Boulder,80301,40.02858614737195, -105.242300790306,https://www.gebhardtbmw.com/
-BMW of Loveland,U.S,CO,50070,(970) 292-5200,4150 Byrd Dr,Loveland,80538,40.43524829130193, -104.99460108842875,https://www.bmwofloveland.com/
-BMW of North Haven,U.S,CT,59127,(203) 239-7272,610 Washington Ave,North Haven,06473,41.420821676173034, -72.83884441535714,https://www.bmwofnorthhaven.com/
-BMW of New London,U.S,CT,36582,(860) 447-3141,543 Colman St,New London,06320,41.36453166334262, -72.11564837674518,https://www.bmwofnewlondon.com/
-New Country BMW,U.S,CT,20173,(860) 522-6134,1 Weston Park Rd,Hartford,06120,41.781996446638495, -72.66737454830272,https://www.newcountrybmw.com/
-Continental BMW of Darien,U.S,CT,23200,(203) 656-1804,128 Middlesex Rd,Darien,06820,41.07293565878297, -73.47677476005713,https://www.bmwdarien.com/
-BMW of Waterbury,U.S,CT,43039,(860) 274-7515,133 Schraffts Dr,Waterbury,06705,41.54165622506271, -72.98927394282985,https://www.bmwofwaterbury.com/
-BMW of Ridgefield,U.S,CT,51085,(203) 438-0471,746 Danbury Rd,Ridgefield,06877,41.33099297304948, -73.4719941848127,https://www.bmwofridgefield.com/
-BMW of Bridgeport,U.S,CT,24618,(203) 334-1672,43 North Ave,Bridgeport,06606,41.2019700726406, -73.18882865837953,https://www.bmwofbridgeport.com/
-BMW of Greenwich,U.S,CT,40808,(203) 413-1900,355 West Putnam Ave,Greenwich,06830,41.02337584569176, -73.6386117633805,https://www.bmwofgreenwich.com/
-Union Park BMW,U.S,DE,81000,(302) 658-7245,1900 Pennsylvania Ave,Wilmington,19806,39.75440850477937, -75.57051168350685,https://www.unionparkbmw.com/
-I. G. Burton BMW,U.S,DE,36493,(302) 424-3042,509 Bay Rd,Milford,19963,38.946763598780684, -75.42695872911483,https://www.igburtonbmw.com/
-Tom Bush BMW Orange Park,U.S,FL,46778,(904) 777-2500,6914 Blanding Blvd,Jacksonville,32244,30.224893870708712, -81.73854170097644,https://www.tombushbmwop.com/
-Bert Smith International,U.S,FL,93777,(727) 527-1111,3800 34th St N,St. Petersburg,33714,27.807301882934286, -82.68017171247294,https://www.bertsmithbmw.com/
-Ferman BMW,U.S,FL,49134,(727) 785-3900,31400 US Hwy 19 N,Palm Harbor,34684,28.05754030273675, -82.74007954867109,https://www.fermanbmw.com/
-BMW of Tampa,U.S,FL,50929,(813) 936-5500,10902 N Florida Ave,Tampa,33612,28.05441133561332, -82.45651718175809,https://www.bmwoftampa.com/
-Fields BMW Lakeland,U.S,FL,10736,(863) 816-1234,4285 Lakeland Hills Blvd,Lakeland,33805,28.09690120089721, -81.95448080263341,https://www.fieldsbmwlakeland.com/
-BMW of Ocala,U.S,FL,47727,(352) 861-0234,5145 SW College Rd,Ocala,34474,29.131255370482837, -82.2057677007389,https://www.bmwinnocala.com/
-Melbourne BMW,U.S,FL,48600,(321) 727-3788,1432 S Harbor City Blvd,Melbourne,32901,28.0861909077308, -80.60721409099254,https://www.bmwinnmelbourne.com/
-Fields BMW South Orlando,U.S,FL,96255,(407) 956-6300,9750 S Orange Blossom Trl,Orlando,32837,28.414988973823956, -81.40487532220088,https://www.fieldsbmworlando.com/
-BMW of Tallahassee/Capital BMW,U.S,FL,20412,(866) 203-6076,3701 W Tennessee St,Tallahassee,32304,30.468852155799144, -84.35975783375356,https://www.capital-bmw.com/
-Fields BMW of Daytona,U.S,FL,29867,(386) 274-1200,1050 N Tomoka Farms Rd,Daytona Beach,32124,29.20307540891016, -81.09804983010676,https://www.fieldsbmwofdaytona.com/
-BMW of Gainesville,U.S,FL,34748,(352) 376-4551,2853 N Main St,Gainesville,32609,29.67851764595669, -82.31821339886417,https://www.bmwofgainesville.com/
-BMW of Wesley Chapel,U.S,FL,36637,(813) 907-3600,26645 State Road 56,Wesley Chapel,33544,28.18876547217286, -82.3750547737937,https://www.bmwfwesleychapel.com/
-BMW of South Miami/South Motors BMW,U.S,FL,96603,(305) 256-2200,16150 S Dixie Hwy,Miami,33157,25.61958345806584, -80.34494107204488,https://www.bmwofsouthmiami.com/
-BMW of Sarasota,U.S,FL,32147,(941) 923-2700,5151 Clark Rd,Sarasota,34233,27.270412031099145, -82.46695870875544,https://www.bmwofsarasota.com/
-Tom Bush BMW Jacksonville,U.S,FL,46778,(904) 725-0911,9875 Atlantic Blvd,Jacksonville,32225,30.323489750938048, -81.5429087178814,https://www.tombushbmw.com/
-Braman BMW Miami,U.S,FL,20626,(305) 571-1200,2060 Biscayne Blvd,Miami,33137,25.796799796777353, -80.18946343318397,https://www.bramanmiami.com/
-Braman BMW West Palm Beach,U.S,FL,33409,(561) 609-0120,2901 Okeechobee Blvd, West Palm Beach,33137,25.796799796777353, -80.18946343318397,https://www.bramanbmwwpb.com/
-Lauderdale BMW of Pembroke Pines,U.S,FL,75784,(954) 620-5050,14800 Sheridan St,Pembroke Pines,33331,26.028597127833883, -80.34570349160987,https://www.bmwofpembrokepines.com/
-BMW of Fort Lauderdale,U.S,FL,75784,(954) 527-3800,1441 S Federal Hwy,Fort Lauderdale,33316,26.103355136544533, -80.13726531990771,https://www.bmwoffortlauderdale.com/
-BMW of Coconut Creek,U.S,FL,46697,(877) 340-5841,4401 W Sample Rd,Coconut Creek,33073,26.275639602908495, -80.18430763948169,https://www.bmwofcoconutcreek.com/
-Germain BMW of Naples,U.S,FL,xxxx, (239) 643-2220,11286 Tamiami Trl N, Naples,34110,26.276761970645197, -81.80103763614662,https://www.germainbmw.com/
-Germain BMW South,U.S,FL,xxxx, (239) 389-7009,3707 Davis Blvd, Naples,34104,26.13922965302259, -81.76294599042397,https://www.germainbmwsouth.com/
-BMW of Fort Myers,U.S,FL,22081,(239) 433-8378,15421 S Tamiami Trail,Fort Myers,33908,26.520006075797507, -81.86708290454801,https://www.bmwoffortmyers.com/
-Sandy Sansing BMW,U.S,FL,10698,(850) 477-1855,186 W Airport Blvd,Pensacola,32505,30.473706195622395, -87.2518583485616,https://www.sandysansingbmw.com/
-Braman Motorcars of Jupiter,U.S,FL,46891,(561) 688-7000,1555 W Indiantown Rd,Jupiter,33458,26.934824701720025, -80.12219976644059,https://www.bramanbmw.com/
-BMW of Fort Walton Beach,U.S,FL,23805,(850) 863-2161,329 Miracle Strip Pkwy SW,Fort Walton Beach,32548,30.454081036848372, -86.63903085835284,https://www.bmwfwb.com/
-Coggin BMW Treasure Coast,U.S,FL,21553,(772) 429-8300,4429 S US Hwy 1,Fort Pierce,34982,27.382385870494044, -80.32584796695772,https://www.cogginbmw.com/
-BMW of Delray Beach,U.S,FL,46586,(561) 491-2329,2900 S Federal Hwy,Delray Beach,33483,26.440904748783073, -80.0861717376242,https://www.bmwofdelraybeach.com/
-BMW of Albany,U.S,GA,26726,(229) 883-2040,801 E Oglethorpe Blvd,Albany,31705,31.574270842038146, -84.13152690671866,https://www.bmwofalbany.com/
-Taylor BMW,U.S,GA,36328,(866) 463-5727,4180 Washington Rd,Evans,30809,33.51885341152293, -82.11753446445078,https://www.taylorbmw.com/
-Critz BMW,U.S,GA,25000,(912) 354-7000,7000 Abercorn St,Savannah,31406,32.013855598441815, -81.114598733148,https://www.critzbmw.com/
-Athens BMW,U.S,GA,26540,(706) 549-5340,3040 Atlanta Hwy,Athens,30606,33.94405748154523, -83.44184056612882,https://www.athensbmw.com/
-BMW of Gwinnett Place,U.S,GA,20648,(770) 476-8800,3264 Commerce Ave NW,Duluth,30096,33.95922314305975, -84.1192190907267,https://www.bmwofgwinnettplace.com/
-United BMW,U.S,GA,45051,(866) 497-5221,11458 Alpharetta Hwy,Roswell,30076,34.06720173694581, -84.31716094892823,https://www.unitedbmw.com/
-Nalley BMW of Decatur,U.S,GA,26715,(404) 292-1400,1606 Church St,Decatur,30033,33.794213511420956, -84.283895226194,https://www.nalleybmw.com/
-BMW of Macon,U.S,GA,22918,(478) 757-7000,4781 Riverside Dr,Macon,31210,32.92381138235788, -83.70892847596846,https://www.bmwofmacon.com/
-Global Imports BMW,U.S,GA,21850,(800) 263-0137,500 Interstate North Pkwy SE,Atlanta,30339,33.89840035169758, -84.45067996189377,https://www.atlantabmw.com/
-BMW of Columbus,U.S,GA,26701,(706) 596-2888,6549 Whittlesey Blvd,Columbus,31909,32.55032441399023, -84.9356690140773,https://www.bmwofcolumbus.com/
-BMW of South Atlanta,U.S,GA,30955,(770) 969-0755,4171 Jonesboro Rd,Union City,30291,33.567889305063865, -84.52163566244508,https://www.bmwofsouthatlanta.com/
-BMW of Honolulu,U.S,HI,76731,(808) 597-1225,777 Kapiolani Blvd,Honolulu,96813,21.300217607590216, -157.85401054657927,https://www.bmwhawaii.com/
-BMW of Hawaii (KONA),U.S,HI,XXXXX,(808) 930-3400,74-5533 Loloku St,Kailua-Kona,96740,19.644299804888345, -156.00253402991854,https://www.bmwbigisland.com/
-BMW of Maui,U.S,HI,76731,(808) 877-4269,151 Alaʻihi St,Kahului,96732,20.87853309235552, -156.44935888940375,https://www.bmwofmaui.com/
-BMW of Des Moines,U.S,IA,29672,(515) 989-5681,9631 Hickman Rd,Urbandale,50322,41.61607511245901, -93.7524840662513,https://www.bmwdesmoines.com/
-Kimberly BMW of Davenport,U.S,IA,26865,(563) 391-8300,625 W Kimberly Rd,Davenport,52806,41.55977999952799, -90.58152178846709,https://www.bmwofdavenport.com/
+BMW of Monrovia,U.S,CA,31642,(626) 358-4269,1425 S Mountain Ave,Monrovia,91016,34.1373576833138,-117.98693514232885,https://www.bmwofmonrovia.net/
+Valencia BMW,U.S,CA,22180,(661) 254-8000,23435 Valencia Blvd,Valencia,91355,34.42107787993354,-118.54889998826944,https://www.valenciabmw.com/
+Bob Smith BMW,U.S,CA,4637,(818) 346-3144,24500 Calabasas Rd,Calabasas,91302,34.14956293058092,-118.66127135944511,https://bobsmithbmw.com/
+Rusnak BMW,U.S,CA,86846,(805) 496-6500,3645 Auto Mall Dr,Thousand Oaks,91362,34.16299627844229,-118.83108719012922,https://www.rusnakbmw.com/
+BMW of Camarillo/Steve Thomas BMW,U.S,CA,17990,(805) 482-8878,411 Daily Dr,Camarillo,93010,34.2199741604052,-119.06433279012693,https://www.bmwofcamarillo.com/
+BMW of Bakersfield,U.S,CA,24781,(661) 396-4040,5400 Gasoline Alley Dr,Bakersfield,93313,35.30482733536447,-119.03430091534234,https://www.bmwofbakersfield.com/
+BMW Santa Barbara,U.S,CA,26718,(805) 682-2000,402 S Hope Ave,Santa Barbara,93105,34.43410059792072,-119.74622788826882,https://www.bmwsantabarbara.com/
+BMW of Santa Maria,U.S,CA,65734,(805) 614-0306,2150 S College Dr,Santa Maria,93455,34.92198402673174,-120.42429241153665,https://www.bmwsm.com/
+BMW of San Luis Obispo,U.S,CA,22820,(805) 543-4423,1401 Calle Joaquin,San Luis Obispo,93405,35.2513717481605,-120.67963673850916,https://www.bmwofslo.com/
+Santa Monica BMW,U.S,CA,4660,(310) 829-3535,1127 Santa Monica Blvd,Santa Monica,90401,34.02285740986545,-118.48814221712155,https://www.smbmw.com/
+BMW of San Francisco,U.S,CA,49544,(415) 551-2639,1675 Howard St,San Francisco,94103,37.770845168757226,-122.41685008997231,https://www.bmwsf.com/
+East Bay BMW,U.S,CA,10731,(888) 593-7018,4350 Rosewood Dr,Pleasanton,94588,37.69987556169144,-121.8765199727842,https://www.eastbaybmw.com/
+BMW of Buena Park,U.S,CA,47046,(714) 598-3738,6750 Auto Center Dr,Buena Park,90621,33.8623401902663,-117.98857882082642,https://www.bmwbuenapark.com/
+BMW of Fremont,U.S,CA,24856,(510) 224-4820,5720 Cushing Pkwy,Fremont,94538,37.499015697760605,-121.97527238813554,https://www.bmwoffremont.com/
+BMW of Mountain View,U.S,CA,21618,(650) 943-1000,150 E El Camino Real,Mountain View,94040,37.3808633814288,-122.0715093746477,https://www.bmwofmountainview.com/
+Peter Pan BMW,U.S,CA,32652,(650) 349-9077,1625 Adrian Rd,Burlingame,94010,37.543405949364136,-122.30301281512007,https://www.peterpanbmw.com/
+Weatherford BMW of Berkley,U.S,CA,4514,(510) 654-8280,735 Ashby Ave,Berkeley,94710,37.8505247766516,-122.29448794394169,https://www.weatherfordbmw.com/
+BMW of San Rafael,U.S,CA,42869,(415) 482-2000,1599 Francisco Blvd E,San Rafael,94901,37.95146773278675,-122.49470943044389,https://www.bmwofsanrafael.com/
+Stevens Creek BMW,U.S,CA,22083,(408) 249-9070,4343 Stevens Creek Blvd,Santa Clara,95051,37.32419819443075,-121.97806666300612,https://www.stevenscreekbmw.com/
+BMW of Sherman Oaks,U.S,CA,47724,(818) 907-9995,5201 Van Nuys Blvd,Sherman Oaks,91401,34.165509972626154,-118.44925594834982,https://www.bmwshermanoaks.com/
+BMW of Monterey,U.S,CA,30822,(866) 299-5459,1 Geary Plaza,Seaside,93955,36.61455958253676,-121.84321765564117,https://www.bmwmonterey.com/
+Century West BMW,U.S,CA,20268,(818) 432-5800,4245 Lankershim Blvd,North Hollywood,91602,34.14719519825643,-118.36418916129449,https://www.centurywestbmw.com/
+McKenna BMW Norwalk,U.S,CA,96733,(562) 868-3233,10900 Firestone Blvd,Norwalk,90650,33.92311889975542,-118.10221695945454,https://www.mckennabmw.com/
+New Century BMW,U.S,CA,17966,(626) 570-8444,1139 W Main St,Alhambra,91801,34.09190867278375,-118.1349813766391,https://www.newcenturybmw.com/
+Long Beach BMW,U.S,CA,31643,(562) 427-5494,1660 E Spring St,Signal Hill,90755,33.811097445393294,-118.17094590548629,https://www.longbeachbmw.com/
+BMW of Downtown Los Angeles/Nick Alexander Imports,U.S,CA,4942,(323) 583-1901,6333 S Alameda St,Los Angeles,90001,33.98264949119104,-118.23662675205568,https://www.bmwdtla.com/
+BMW of San Francisco,U.S,CA,49544,(628) 221-7930,1675 Howard St,San Francisco,94103,37.77080276480308,-122.41675353045204,https://www.bmwsf.com/
+Beverly Hills BMW,U.S,CA,21390,(310) 358-7800,5070 Wilshire Blvd,Los Angeles,90036,34.06205453544053,-118.34009806129791,https://www.bmwofbeverlyhills.com/
+Pacific BMW,U.S,CA,76837,(818) 246-5600,800 S Brand Blvd,Glendale,91204,34.1374063376307,-118.25449738828127,https://www.pacificbmw.com/
+South Bay BMW,U.S,CA,41903,(310) 939-7300,18800 Hawthorne Blvd,Torrance,90504,33.86052563873095,-118.35117301158098,https://www.southbaybmw.com/
+BMW of Carlsbad,U.S,CA,xxxx,(844) 684-4406,1060 Auto Center Ct,Carlsbad,92008,33.134159,-117.324318,https://www.bmwcarlsbad.com/
+BMW of Chula Vista,U.S,CA,xxxx,(619) 598-1100,670 Main St,Chula Vista,91911,,,https://bmwofchulavista.com/
+Winslow BMW of Colorado Springs,U.S,CO,16418,(719) 473-1373,730 N Circle Dr,Colorado Springs,80909,38.91316641124938,-104.81452434574187,https://www.winslowbmw.com/
+Schomp BMW of Highlands Ranch,U.S,CO,5042,(303) 471-3772,1190 Plum Valley Ln,Highlands Ranch,80129,39.56045765745208,-105.0017875518084,https://schompbmw.com/
+BMW of Denver Downtown,U.S,CO,39314,(303) 759-4646,1040 S Colorado Blvd,Denver,80246,39.69775905761017,-104.93958868661126,https://www.bmwofdenverdowntown.com/
+Gebhardt BMW,U.S,CO,5080,(720) 974-1000,4740 Valmont Rd,Boulder,80301,40.02858614737195,-105.242300790306,https://www.gebhardtbmw.com/
+BMW of Loveland,U.S,CO,50070,(970) 292-5200,4150 Byrd Dr,Loveland,80538,40.43524829130193,-104.99460108842875,https://www.bmwofloveland.com/
+BMW of North Haven,U.S,CT,59127,(203) 239-7272,610 Washington Ave,North Haven,06473,41.420821676173034,-72.83884441535714,https://www.bmwofnorthhaven.com/
+BMW of New London,U.S,CT,36582,(860) 447-3141,543 Colman St,New London,06320,41.36453166334262,-72.11564837674518,https://www.bmwofnewlondon.com/
+New Country BMW,U.S,CT,20173,(860) 522-6134,1 Weston Park Rd,Hartford,06120,41.781996446638495,-72.66737454830272,https://www.newcountrybmw.com/
+Continental BMW of Darien,U.S,CT,23200,(203) 656-1804,128 Middlesex Rd,Darien,06820,41.07293565878297,-73.47677476005713,https://www.bmwdarien.com/
+BMW of Waterbury,U.S,CT,43039,(860) 274-7515,133 Schraffts Dr,Waterbury,06705,41.54165622506271,-72.98927394282985,https://www.bmwofwaterbury.com/
+BMW of Ridgefield,U.S,CT,51085,(203) 438-0471,746 Danbury Rd,Ridgefield,06877,41.33099297304948,-73.4719941848127,https://www.bmwofridgefield.com/
+BMW of Bridgeport,U.S,CT,24618,(203) 334-1672,43 North Ave,Bridgeport,06606,41.2019700726406,-73.18882865837953,https://www.bmwofbridgeport.com/
+BMW of Greenwich,U.S,CT,40808,(203) 413-1900,355 West Putnam Ave,Greenwich,06830,41.02337584569176,-73.6386117633805,https://www.bmwofgreenwich.com/
+Union Park BMW,U.S,DE,81000,(302) 658-7245,1900 Pennsylvania Ave,Wilmington,19806,39.75440850477937,-75.57051168350685,https://www.unionparkbmw.com/
+I. G. Burton BMW,U.S,DE,36493,(302) 424-3042,509 Bay Rd,Milford,19963,38.946763598780684,-75.42695872911483,https://www.igburtonbmw.com/
+Tom Bush BMW Orange Park,U.S,FL,46778,(904) 777-2500,6914 Blanding Blvd,Jacksonville,32244,30.224893870708712,-81.73854170097644,https://www.tombushbmwop.com/
+Bert Smith International,U.S,FL,93777,(727) 527-1111,3800 34th St N,St. Petersburg,33714,27.807301882934286,-82.68017171247294,https://www.bertsmithbmw.com/
+Ferman BMW,U.S,FL,49134,(727) 785-3900,31400 US Hwy 19 N,Palm Harbor,34684,28.05754030273675,-82.74007954867109,https://www.fermanbmw.com/
+BMW of Tampa,U.S,FL,50929,(813) 936-5500,10902 N Florida Ave,Tampa,33612,28.05441133561332,-82.45651718175809,https://www.bmwoftampa.com/
+Fields BMW Lakeland,U.S,FL,10736,(863) 816-1234,4285 Lakeland Hills Blvd,Lakeland,33805,28.09690120089721,-81.95448080263341,https://www.fieldsbmwlakeland.com/
+BMW of Ocala,U.S,FL,47727,(352) 861-0234,5145 SW College Rd,Ocala,34474,29.131255370482837,-82.2057677007389,https://www.bmwinnocala.com/
+Melbourne BMW,U.S,FL,48600,(321) 727-3788,1432 S Harbor City Blvd,Melbourne,32901,28.0861909077308,-80.60721409099254,https://www.bmwinnmelbourne.com/
+Fields BMW South Orlando,U.S,FL,96255,(407) 956-6300,9750 S Orange Blossom Trl,Orlando,32837,28.414988973823956,-81.40487532220088,https://www.fieldsbmworlando.com/
+BMW of Tallahassee/Capital BMW,U.S,FL,20412,(866) 203-6076,3701 W Tennessee St,Tallahassee,32304,30.468852155799144,-84.35975783375356,https://www.capital-bmw.com/
+Fields BMW of Daytona,U.S,FL,29867,(386) 274-1200,1050 N Tomoka Farms Rd,Daytona Beach,32124,29.20307540891016,-81.09804983010676,https://www.fieldsbmwofdaytona.com/
+BMW of Gainesville,U.S,FL,34748,(352) 376-4551,2853 N Main St,Gainesville,32609,29.67851764595669,-82.31821339886417,https://www.bmwofgainesville.com/
+BMW of Wesley Chapel,U.S,FL,36637,(813) 907-3600,26645 State Road 56,Wesley Chapel,33544,28.18876547217286,-82.3750547737937,https://www.bmwfwesleychapel.com/
+BMW of South Miami/South Motors BMW,U.S,FL,96603,(305) 256-2200,16150 S Dixie Hwy,Miami,33157,25.61958345806584,-80.34494107204488,https://www.bmwofsouthmiami.com/
+BMW of Sarasota,U.S,FL,32147,(941) 923-2700,5151 Clark Rd,Sarasota,34233,27.270412031099145,-82.46695870875544,https://www.bmwofsarasota.com/
+Tom Bush BMW Jacksonville,U.S,FL,46778,(904) 725-0911,9875 Atlantic Blvd,Jacksonville,32225,30.323489750938048,-81.5429087178814,https://www.tombushbmw.com/
+Braman BMW Miami,U.S,FL,20626,(305) 571-1200,2060 Biscayne Blvd,Miami,33137,25.796799796777353,-80.18946343318397,https://www.bramanmiami.com/
+Braman BMW West Palm Beach,U.S,FL,33409,(561) 609-0120,2901 Okeechobee Blvd,West Palm Beach,33137,25.796799796777353,-80.18946343318397,https://www.bramanbmwwpb.com/
+Lauderdale BMW of Pembroke Pines,U.S,FL,75784,(954) 620-5050,14800 Sheridan St,Pembroke Pines,33331,26.028597127833883,-80.34570349160987,https://www.bmwofpembrokepines.com/
+BMW of Fort Lauderdale,U.S,FL,75784,(954) 527-3800,1441 S Federal Hwy,Fort Lauderdale,33316,26.103355136544533,-80.13726531990771,https://www.bmwoffortlauderdale.com/
+BMW of Coconut Creek,U.S,FL,46697,(877) 340-5841,4401 W Sample Rd,Coconut Creek,33073,26.275639602908495,-80.18430763948169,https://www.bmwofcoconutcreek.com/
+Germain BMW of Naples,U.S,FL,xxxx,(239) 643-2220,11286 Tamiami Trl N,Naples,34110,26.276761970645197,-81.80103763614662,https://www.germainbmw.com/
+Germain BMW South,U.S,FL,xxxx,(239) 389-7009,3707 Davis Blvd,Naples,34104,26.13922965302259,-81.76294599042397,https://www.germainbmwsouth.com/
+BMW of Fort Myers,U.S,FL,22081,(239) 433-8378,15421 S Tamiami Trail,Fort Myers,33908,26.520006075797507,-81.86708290454801,https://www.bmwoffortmyers.com/
+Sandy Sansing BMW,U.S,FL,10698,(850) 477-1855,186 W Airport Blvd,Pensacola,32505,30.473706195622395,-87.2518583485616,https://www.sandysansingbmw.com/
+Braman Motorcars of Jupiter,U.S,FL,46891,(561) 688-7000,1555 W Indiantown Rd,Jupiter,33458,26.934824701720025,-80.12219976644059,https://www.bramanbmw.com/
+BMW of Fort Walton Beach,U.S,FL,23805,(850) 863-2161,329 Miracle Strip Pkwy SW,Fort Walton Beach,32548,30.454081036848372,-86.63903085835284,https://www.bmwfwb.com/
+Coggin BMW Treasure Coast,U.S,FL,21553,(772) 429-8300,4429 S US Hwy 1,Fort Pierce,34982,27.382385870494044,-80.32584796695772,https://www.cogginbmw.com/
+BMW of Delray Beach,U.S,FL,46586,(561) 491-2329,2900 S Federal Hwy,Delray Beach,33483,26.440904748783073,-80.0861717376242,https://www.bmwofdelraybeach.com/
+BMW of Albany,U.S,GA,26726,(229) 883-2040,801 E Oglethorpe Blvd,Albany,31705,31.574270842038146,-84.13152690671866,https://www.bmwofalbany.com/
+Taylor BMW,U.S,GA,36328,(866) 463-5727,4180 Washington Rd,Evans,30809,33.51885341152293,-82.11753446445078,https://www.taylorbmw.com/
+Critz BMW,U.S,GA,25000,(912) 354-7000,7000 Abercorn St,Savannah,31406,32.013855598441815,-81.114598733148,https://www.critzbmw.com/
+Athens BMW,U.S,GA,26540,(706) 549-5340,3040 Atlanta Hwy,Athens,30606,33.94405748154523,-83.44184056612882,https://www.athensbmw.com/
+BMW of Gwinnett Place,U.S,GA,20648,(770) 476-8800,3264 Commerce Ave NW,Duluth,30096,33.95922314305975,-84.1192190907267,https://www.bmwofgwinnettplace.com/
+United BMW,U.S,GA,45051,(866) 497-5221,11458 Alpharetta Hwy,Roswell,30076,34.06720173694581,-84.31716094892823,https://www.unitedbmw.com/
+Nalley BMW of Decatur,U.S,GA,26715,(404) 292-1400,1606 Church St,Decatur,30033,33.794213511420956,-84.283895226194,https://www.nalleybmw.com/
+BMW of Macon,U.S,GA,22918,(478) 757-7000,4781 Riverside Dr,Macon,31210,32.92381138235788,-83.70892847596846,https://www.bmwofmacon.com/
+Global Imports BMW,U.S,GA,21850,(800) 263-0137,500 Interstate North Pkwy SE,Atlanta,30339,33.89840035169758,-84.45067996189377,https://www.atlantabmw.com/
+BMW of Columbus,U.S,GA,26701,(706) 596-2888,6549 Whittlesey Blvd,Columbus,31909,32.55032441399023,-84.9356690140773,https://www.bmwofcolumbus.com/
+BMW of South Atlanta,U.S,GA,30955,(770) 969-0755,4171 Jonesboro Rd,Union City,30291,33.567889305063865,-84.52163566244508,https://www.bmwofsouthatlanta.com/
+BMW of Honolulu,U.S,HI,76731,(808) 597-1225,777 Kapiolani Blvd,Honolulu,96813,21.300217607590216,-157.85401054657927,https://www.bmwhawaii.com/
+BMW of Hawaii (KONA),U.S,HI,XXXXX,(808) 930-3400,74-5533 Loloku St,Kailua-Kona,96740,19.644299804888345,-156.00253402991854,https://www.bmwbigisland.com/
+BMW of Maui,U.S,HI,76731,(808) 877-4269,151 Alaʻihi St,Kahului,96732,20.87853309235552,-156.44935888940375,https://www.bmwofmaui.com/
+BMW of Des Moines,U.S,IA,29672,(515) 989-5681,9631 Hickman Rd,Urbandale,50322,41.61607511245901,-93.7524840662513,https://www.bmwdesmoines.com/
+Kimberly BMW of Davenport,U.S,IA,26865,(563) 391-8300,625 W Kimberly Rd,Davenport,52806,41.55977999952799,-90.58152178846709,https://www.bmwofdavenport.com/
 Dubuque BMW,U.S,IA,46387,(563) 583-7345,600 Century Dr,Dubuque,52002,42.492815591535326,-90.72569381724804,https://www.dubuquebmw.com/
-Junge BMW North Liberty,U.S,IA,46872,(319) 626-9500,525 Jupiter Dr,North Liberty,52317,41.75112814244985, -91.639090888991,https://www.bmwofnorthliberty.com/
-BMW of Idaho Falls,U.S,ID,21538,(208) 529-4269,2200 N Holmes Ave,Idaho Falls,83401,43.46964152517578, -112.07376594047236,https://www.bmwofidahofalls.com/
-Peterson BMW of Boise,U.S,ID,11010,(888) 295-8415,9109 W Fairview Ave,Boise,83704,43.61674475525658, -116.2946731730013,https://www.petersonbmw.com/
-Newbold BMW,U.S,IL,36688,(618) 628-7300,1283 Central Park Dr,O'Fallon,62269,38.5848179704579, -89.94074416165044,https://www.newboldbmw.com/
-Bill Jacobs BMW,U.S,IL,26792,(630) 357-1200,2495 Aurora Ave,Naperville,60540,41.7640895358181, -88.19553251861873,https://www.billjacobsbmw.com/
-Perillo BMW Inc.,U.S,IL,46786,(312) 981-0000,1035 N Clark St,Chicago,60610,41.90182199342191, -87.63126307628308,https://www.perillobmw.com/
-BMW of Elmhurst/Elmhurst BMW,U.S,IL,85200,(630) 833-7945,466 W Lake St,Elmhurst,60126,41.919093402060525, -87.95637688792638,https://www.elmhurstbmw.com/
-Fields BMW Northfield,U.S,IL,96628,(847) 441-5300,700 Frontage Rd,Northfield,60093,42.110570592541116, -87.77540070325922,https://www.fieldsbmwnorthfield.com/
-Patrick BMW,U.S,IL,86716,(847) 843-4000,700 E Golf Rd,Schaumburg,60173,42.050877438565756, -88.06177026518108,https://www.patrickbmw.com/
-Sam Leman BMW of Peoria,U.S,IL,23968,(309) 692-4840,1720 W Pioneer Pkwy,Peoria,61615,40.7829703656685, -89.61959241681758,https://www.bmwofpeoria.com/
-Laurel BMW of Westmont,U.S,IL,24987,(630) 654-5400,430 E Ogden Ave,Westmont,60559,41.811279995190326, -87.96387377074028,https://www.laurelbmw.com/
-BMW of Orland Park,U.S,IL,39797,(708) 460-4545,11030 W 159th St,Orland Park,60467,41.601815804220664, -87.88860368979114,https://www.bmwoforlandpark.com/
-Karl Knauz BMW,U.S,IL,52800,(847) 604-5000,407 Skokie Hwy,Lake Bluff,60044,42.2767794010566, -87.86864429705216,https://www.knauzbmw.com/
-Karl Knauz Motors,U.S,IL,52800,(847) 604-5000,407 Skokie Hwy,Lake Bluff,60044,42.2767794010566, -87.86864429705216,https://www.knauzbmw.com/
-BMW of Crystal Lake,U.S,IL,46518,(815) 455-4330,5213 Northwest Hwy,Crystal Lake,60014,42.25155501805913, -88.28722348606077,https://www.bmwofcrystallake.com/
-Serra BMW Champaign/BMW of Champaign,U.S,IL,39450,(217) 356-0303,100 Burwash Ave,Savoy,61874,40.0747675962096, -88.24922090520747,https://www.serrabmwchampaign.com/
-Isringhausen Imports,U.S,IL,53781,(217) 528-2042,229 E Jefferson St,Springfield,62701,39.80336553462403, -89.65210127268655,https://www.isringhausen.com/
-BMW of Bloomington,U.S,IL,34909,(309) 661-2691,1604 Commerce Pkwy,Bloomington,61704,40.45729997737744, -88.97452255731298,https://www.bmwofbloomington.com/
-Lou Bachrodt BMW,U.S,IL,20415,(815) 332-4700,7070 Cherryvale N Blvd,Rockford,61112,42.25075431111122, -88.97911700325224,https://www.bachrodtbmw.com/
-BMW of Barrington,U.S,IL,62900,(847) 381-8900,1475 S Barrington Rd,Barrington,60010,42.128829197360446, -88.13485168236866,https://www.bmwofbarrington.com/
-BMW of Schererville,U.S,IN,34883,(219) 864-7333,1400 US-41,Schererville,46375,41.49585924640185, -87.47304751678283,https://www.bmwofschererville.com/
-D-Patrick Motoplex,U.S,IN,36639,(812) 473-6590,200 N Green River Rd,Evansville,47715,37.97845268001841, -87.49334903414083,https://www.dpat.com/
-BMW of Fort Wayne,U.S,IN,46288,(866) 938-0974,14 Magnavox Way,Fort Wayne,46804,41.07795888572591, -85.22603461680325,https://www.bmwoffortwayne.com/
-Basney Imports,U.S,IN,46389,(574) 272-8504,52203 Indiana State Route 933,South Bend,46637,41.73475307727731, -86.25103963026433,https://www.basneybmw.com/
+Junge BMW North Liberty,U.S,IA,46872,(319) 626-9500,525 Jupiter Dr,North Liberty,52317,41.75112814244985,-91.639090888991,https://www.bmwofnorthliberty.com/
+BMW of Idaho Falls,U.S,ID,21538,(208) 529-4269,2200 N Holmes Ave,Idaho Falls,83401,43.46964152517578,-112.07376594047236,https://www.bmwofidahofalls.com/
+Peterson BMW of Boise,U.S,ID,11010,(888) 295-8415,9109 W Fairview Ave,Boise,83704,43.61674475525658,-116.2946731730013,https://www.petersonbmw.com/
+Newbold BMW,U.S,IL,36688,(618) 628-7300,1283 Central Park Dr,O'Fallon,62269,38.5848179704579,-89.94074416165044,https://www.newboldbmw.com/
+Bill Jacobs BMW,U.S,IL,26792,(630) 357-1200,2495 Aurora Ave,Naperville,60540,41.7640895358181,-88.19553251861873,https://www.billjacobsbmw.com/
+Perillo BMW Inc.,U.S,IL,46786,(312) 981-0000,1035 N Clark St,Chicago,60610,41.90182199342191,-87.63126307628308,https://www.perillobmw.com/
+BMW of Elmhurst/Elmhurst BMW,U.S,IL,85200,(630) 833-7945,466 W Lake St,Elmhurst,60126,41.919093402060525,-87.95637688792638,https://www.elmhurstbmw.com/
+Fields BMW Northfield,U.S,IL,96628,(847) 441-5300,700 Frontage Rd,Northfield,60093,42.110570592541116,-87.77540070325922,https://www.fieldsbmwnorthfield.com/
+Patrick BMW,U.S,IL,86716,(847) 843-4000,700 E Golf Rd,Schaumburg,60173,42.050877438565756,-88.06177026518108,https://www.patrickbmw.com/
+Sam Leman BMW of Peoria,U.S,IL,23968,(309) 692-4840,1720 W Pioneer Pkwy,Peoria,61615,40.7829703656685,-89.61959241681758,https://www.bmwofpeoria.com/
+Laurel BMW of Westmont,U.S,IL,24987,(630) 654-5400,430 E Ogden Ave,Westmont,60559,41.811279995190326,-87.96387377074028,https://www.laurelbmw.com/
+BMW of Orland Park,U.S,IL,39797,(708) 460-4545,11030 W 159th St,Orland Park,60467,41.601815804220664,-87.88860368979114,https://www.bmwoforlandpark.com/
+Karl Knauz BMW,U.S,IL,52800,(847) 604-5000,407 Skokie Hwy,Lake Bluff,60044,42.2767794010566,-87.86864429705216,https://www.knauzbmw.com/
+Karl Knauz Motors,U.S,IL,52800,(847) 604-5000,407 Skokie Hwy,Lake Bluff,60044,42.2767794010566,-87.86864429705216,https://www.knauzbmw.com/
+BMW of Crystal Lake,U.S,IL,46518,(815) 455-4330,5213 Northwest Hwy,Crystal Lake,60014,42.25155501805913,-88.28722348606077,https://www.bmwofcrystallake.com/
+Serra BMW Champaign/BMW of Champaign,U.S,IL,39450,(217) 356-0303,100 Burwash Ave,Savoy,61874,40.0747675962096,-88.24922090520747,https://www.serrabmwchampaign.com/
+Isringhausen Imports,U.S,IL,53781,(217) 528-2042,229 E Jefferson St,Springfield,62701,39.80336553462403,-89.65210127268655,https://www.isringhausen.com/
+BMW of Bloomington,U.S,IL,34909,(309) 661-2691,1604 Commerce Pkwy,Bloomington,61704,40.45729997737744,-88.97452255731298,https://www.bmwofbloomington.com/
+Lou Bachrodt BMW,U.S,IL,20415,(815) 332-4700,7070 Cherryvale N Blvd,Rockford,61112,42.25075431111122,-88.97911700325224,https://www.bachrodtbmw.com/
+BMW of Barrington,U.S,IL,62900,(847) 381-8900,1475 S Barrington Rd,Barrington,60010,42.128829197360446,-88.13485168236866,https://www.bmwofbarrington.com/
+BMW of Schererville,U.S,IN,34883,(219) 864-7333,1400 US-41,Schererville,46375,41.49585924640185,-87.47304751678283,https://www.bmwofschererville.com/
+D-Patrick Motoplex,U.S,IN,36639,(812) 473-6590,200 N Green River Rd,Evansville,47715,37.97845268001841,-87.49334903414083,https://www.dpat.com/
+BMW of Fort Wayne,U.S,IN,46288,(866) 938-0974,14 Magnavox Way,Fort Wayne,46804,41.07795888572591,-85.22603461680325,https://www.bmwoffortwayne.com/
+Basney Imports,U.S,IN,46389,(574) 272-8504,52203 Indiana State Route 933,South Bend,46637,41.73475307727731,-86.25103963026433,https://www.basneybmw.com/
 BMW of Lafayette,U.S,IN,56843,(765) 449-2800,320 Sagamore Pkwy S,Lafayette,47905,40.373600,-86.833900,https://www.bmwoflafayette.com/
-Dreyer & Reinbold, Inc.,U.S,IN,27600,(317) 573-0222,96th St & Keystone Ave,Indianapolis,39.92302463217601, -86.11376080336557,https://www.dreyerreinboldbmwnorth.com/
-BMW of Topeka,U.S,KS,41274,(785) 266-8480,3030 S Kansas Ave,Topeka,66611,39.01312999837535, -95.68125035738137,https://www.bmwtopeka.com/
-BMW of Wichita,U.S,KS,44503,(316) 779-2613,11000 E 13th St N,Wichita,67206,37.709364492463145, -97.20954354579716,https://www.bmwofwichita.com/
-Baron BMW,U.S,KS,31015,(913) 722-5100,9010 Shawnee Mission Pkwy,Merriam,66202,39.01628996898453, -94.69161815340829,https://www.baronbmw.com/
-BMW of Bowling Green,U.S,KY,50229,(270) 745-0001,325 Three Springs Rd,Bowling Green,42104,36.937147511252014, -86.42113794768098,https://www.bmwofbowlinggreen.com/
-BMW of Louisville,U.S,KY,43381,(502) 499-5080,4 Autocenter Dr,Louisville,40299,38.21245698944528, -85.53960591693865,https://www.bmwloiusville.com/
-Bluegrass BMW,U.S,KY,32923,(270) 444-0660,3300 Park Ave,Paducah,42001,37.08430476334768, -88.65063444397624,https://www.bluegrassbmw.com/
-Don Jacobs BMW,U.S,KY,86627,(859) 276-3546,2689 Nicholasville Rd,Lexington,40503,37.99836491930177, -84.52267066112641,https://www.donjacobsbmw.com/
-Walker BMW,U.S,LA,46550,(318) 445-6678,6655 Coliseum Blvd,Alexandria,71303,31.294709122197734, -92.5169350651835,https://www.walkerbmw.com/
-Orr BMW of Shreveport,U.S,LA,43764,(318) 629-1269,7560 E Kings Hwy,Shreveport,71105,32.44098168306356, -93.70934180369258,https://www.orrbmw.com/
-Brian Harris BMW,U.S,LA,76504,(225) 754-1200,12336 Airline Hwy,Baton Rouge,70817,30.386603961063294, -91.04437074979893,https://www.brianharrisautogroup.com/bmw
-Peake BMW,U.S,LA,20721,(504) 469-6165,2630 Veterans Blvd,Kenner,70062,30.00665299154554, -90.23100884611485,https://www.peakebmw.com/
-BMW of Lafayette,U.S,LA,46753,(337) 769-2600,1401 Surrey St,Lafayette,70501,30.155480450219216, -92.0915601902873,https://www.mossbmw.com/
-BMW of Rockland,U.S,MA,51008,(781) 982-4556,1040 Hingham St,Rockland,02370,42.16758042478267, -70.89908510140731,https://www.southshorebmw.com/
-BMW of Cape Cod,U.S,MA,36635,(888) 306-0995,500 Yarmouth Rd,Hyannis,02601,41.666192781621426, -70.27083719773393,https://www.bmwofcapecod.com/
-BMW of Lenox,MA,U.S,50201,(413) 443-4702,374 Pittsfield Rd, Lenox, 01240,42.397227341176915, -73.26917046276532,https://www.bmwlenox.com/?utm_source=google&utm_medium=organic&utm_campaign=berkshire-bmw-pittsfield-sales
-BMW of West Springfield,U.S,MA,32111,(413) 301-9053,1712 Riverdale St,West Springfield,01089,42.150236627206695, -72.63221195538117,https://www.bmwofwestspringfield.com/
-Herb Chambers BMW,U.S,MA,34400,(617) 731-1700,1186 Commonwealth Ave,Boston,02134,42.35037780062538, -71.12794119954908,https://www.herbchambersbmw.com/
-BMW of Sudbury,U.S,MA,31026,(508) 903-5300,128 Boston Post Rd,Sudbury,01776,42.36396979387917, -71.39488584585021,https://www.bmwofsudbury.com/
-BMW of Shrewsbury,U.S,MA,46539,(508) 581-5500,770 Boston Turnpike,Shrewsbury,01545,42.277173774810514, -71.69362306092215,https://www.bmwofshrewsbury.com/
-BMW of Norwood,U.S,MA,51007,(781) 762-2691,918 Providence Hwy,Norwood,02062,42.18120023062368, -71.18835904928278,https://www.bmwofnorwood.com/
-BMW of Peabody,U.S,MA,10698,(978) 532-8300,221 Andover St,Peabody,01960,42.545937779327716, -70.94376890323747,https://www.bmwofpeabody.com/
-BMW of Bel Air,U.S,MD,51009,(443) 640-1000,716 Belair Rd,Bel Air,21014,39.52237098328812, -76.35919617085075,https://www.bmwofbelair.com/
-BMW of Annapolis,U.S,MD,32146,(410) 349-2509,25 Old Mill Bottom Rd N,Annapolis,21409,39.02368968408586, -76.47709273224355,https://www.bmwofannapolis.com/
-BMW of Owings Mills,U.S,MD,48289,(410) 902-8700,9702 Reisterstown Rd,Owings Mills,21117,39.40608290697748, -76.7611986187324,https://www.bmwofowingsmills.com/
-BMW of Catonsville,U.S,MD,40305,(410) 744-2000,6700 Baltimore National Pike,Baltimore,21228,39.29058985641942, -76.77027087640896,https://www.bmwofcatonsville.com/
-BMW of Annapolis,U.S,MD,32146,(410) 349-9312,25 Old Mill Bottom Rd N,Annapolis,21409,39.023656343761644, -76.47701763039446,https://www.bmwofannapolis.com/
-BMW of Towson,U.S,MD,51009,(667) 930-2458,700 Kenilworth Dr,Towson,21204,39.41091621352036, -76.61667202852713,https://www.bmwoftowson.com/
-BMW of Rockville,U.S,MD,50948,(301) 984-8899,1300 Rockville Pike,Rockville,20852,39.066912231501014, -77.12709504573473,https://www.bmwofrockville.com/
-Passport BMW,U.S,MD,35797,(301) 423-2700,4730 Auth Pl,Suitland,20746,38.82514154070267, -76.91921474389686,https://www.passportbmw.com/
-BMW of Silver Spring,U.S,MD,79100,(301) 890-3000,3211 Automobile Blvd,Silver Spring,20904,39.07884220052114, -76.94559837641891,https://www.bmwofsilverspring.com/
-BMW of Westbrook,U.S,ME,76472,(207) 854-3200,7 Saunders Way,Westbrook,04092,43.67464852770205, -70.33924294550916,https://www.bmwofwestbrook.com/
-BMW of Traverse City,U.S,MI,33540,(231) 922-2002,2801 N US Highway 31 S,Traverse City,49684,44.72900543811253, -85.64709437244126,https://www.bmwoftraversecity.com/
-BMW of Okemos,U.S,MI,29189,(517) 853-2600,2186 Jolly Rd,Okemos,48864,42.68240269864443, -84.45187663021714,https://www.bmwofokemos.com/
-BMW of Ann Arbor,U.S,MI,50336,(734) 663-3309,501 Auto Mall Dr,Ann Arbor,48103,42.287108181802424, -83.8211606572234,https://www.bmwofannarbor.com/
-BMW of Grand Blanc,U.S,MI,50888,(810) 695-4400,9099 Holly Rd,Grand Blanc,48439,42.900251757356656, -83.6303088050688,https://www.bmwofgrandblanc.com/
-Zeigler BMW of Kalamazoo,U.S,MI,96774,(269) 375-4500,4201 Stadium Dr,Kalamazoo,49008,42.27025866226109, -85.63967570426246,https://www.zeiglerbmw.com/
-BMW of Farmington Hills,U.S,MI,51049,(248) 306-6800,38700 Grand River Ave,Farmington Hills,48335,42.470624189830005, -83.42663270509038,https://www.bmwoffarmingtonhills.com/
-Sharpe BMW,U.S,MI,86862,(616) 452-5101,1010 28th St SE,Grand Rapids,49508,42.91252247262467, -85.64060566089024,https://www.sharpebmw.com/
-BMW of Rochester Hills,U.S,MI,50498,(248) 997-7700,45550 Dequindre Rd,Shelby Township,48317,42.62834740604816, -83.09015940138428,https://www.bmwofrochesterhills.com/
-BMW of Bloomfield Hills,U.S,MI,51106,(248) 642-6565,1845 S Telegraph Rd,Bloomfield Hills,48302,42.61359126503175, -83.30639711487827,https://www.bmwbloomfieldhills.com/
-BMW of Farmington Hills,U.S,MI,51049,(248) 473-8100,38700 Grand River Ave,Farmington Hills,48335,42.470640017513446, -83.42656833207687,https://www.bmwoffarmingtonhills.com/
-Park Place BMW,U.S,MN,21359,(507) 282-9468,1200 S Broadway,Rochester,55904,44.05381270250663, -92.4927582436406,https://www.parkplace-bmw.com/
-BMW of Minnetonka,U.S,MN,30821,(952) 303-7500,15802 Wayzata Blvd,Minnetonka,55391,44.972453582753985, -93.47930321660645,https://www.bmwofminnetonka.com/
-Motorwerks BMW,U.S,MN,30414,(952) 888-2700,1300 American Blvd W,Bloomington,55420,44.860687217211506, -93.29609770126994,https://www.motorwerksbmw.com/
-BMW of West St. Louis,U.S,MO,44013,(636) 227-5454,14417 Manchester Rd,Manchester,63011,38.593914967835964, -90.51735817644142,https://www.bmwofstlouis.com/
-BMW of Springfield,U.S,MO,20416,(417) 889-9200,3500 E Sunshine St,Springfield,65809,37.17992047523074, -93.22291561883455,https://www.bmwofspringfield.com/
-BMW of Kansas City South,U.S,MO,41681,(816) 501-2700,1200 W 104th St,Kansas City,64114,38.939043527842365, -94.60621471320694,https://www.bmwofkansascitysouth.com/
-BMW of Columbia,U.S,MO,26273,(573) 446-2691,1900 I-70 Dr SW,Columbia,65203,38.96617121842817, -92.36709804573944,https://www.bmwofcolumbia.com/
-BMW of Creve Coeur,U.S,MO,21181,(314) 301-1704,777 Decker Ln, Creve Coeur, 63141,38.669824428138845, -90.44622481691765,https://www.plazabmw.com/
-Autohaus BMW of Maplewood,U.S,MO,24024,(314) 727-8870,3015 S Hanley Rd,St. Louis,63143,38.60965359431958, -90.33455184703492,https://www.autohausbmw.com/
-Galleria BMW,U.S,MS,43384,(228) 232-0333,11282 Mandal Pkwy,D'Iberville,39540,30.450473258429664, -88.89853460499297,https://www.galleriabmw.com/
-BMW of Jackson,U.S,MS,49543,(601) 354-2269,5320 I-55 N,Jackson,39211,32.30061758347772, -90.16507703616176,https://www.bmwofjackson.net/
-BMW of Meridian,U.S,MS,41053,(601) 483-8131,1115 N Frontage Rd,Meridian,39301,32.38048582553681, -88.68060092027343,https://www.bmwofmeridian.com/
-Valley Auto World BMW,U.S,NC,36752,(910) 867-7000,3822 Sycamore Dairy Rd,Fayetteville,28303,35.08032737145543, -78.94686941278042,https://www.valleyautoworldbmw.com/
-BMW of Wilmington,U.S,NC,42766,(910) 392-2700,4920 New Centre Dr,Wilmington,28403,34.24289760217089, -77.87910615328845,https://www.bmwofwilmington.com/
-Hendrick BMW,U.S,NC,66788,(866) 755-7302,6800 E Independence Blvd,Charlotte,28227,35.166165782719496, -80.74309349848299,https://www.hendrickbmw.com/
-Flow BMW,U.S,NC,15268,(336) 788-3333,2565 Peters Creek Pkwy,Winston-Salem,27127,36.060619888911376, -80.25762587041646,https://www.flowbmw.com/
-BMW of Southpoint,U.S,NC,26338,(919) 897-2137,225 Kentington Dr,Durham,27713,35.899316571968306, -78.94607114952953,https://www.bmwofsouthpoint.com/
-BMW of Greensboro,U.S,NC,51991,(336) 323-3900,3902 W Wendover Ave,Greensboro,27407,36.06049126233213, -79.87815714343073,https://www.bmwofgreensboro.com/
-BMW of Asheville,U.S,NC,33147,(828) 681-9900,1000 Ridgefield Blvd,Asheville,28806,35.480587338807936, -82.55358971091606,https://www.bmwofasheville.com/
-BMW of Kinston,U.S,NC,16378,(252) 522-3611,1053 Hwy 258 N,Kinston,28504,35.26516278246487, -77.6423791612631,https://www.salebmw.com/
-Leith BMW/BMW of Raleigh,U.S,NC,55200,(919) 876-5432,5603 Capital Blvd,Raleigh,27616,35.86336017426324, -78.5830145587808,https://www.leithbmw.com/
-Hendrick BMW Northlake,U.S,NC,66788,(704) 379-3100,10720 Northlake Auto Plaza Blvd,Charlotte,28269,35.36787023868703, -80.83064541647018,https://www.hendrickbmwnorthlake.com/
-BMW of Omaha,U.S,NE,61100,(402) 393-9700,14800 Branch St,Omaha,68154,41.26180510985503, -96.14521729905074,https://www.bmwofomaha.com/
-BMW of Lincoln,U.S,NE,23071,(402) 479-7500,6701 Telluride Dr,Lincoln,68521,40.879801983153605, -96.68397218557345,https://www.bmwoflincoln.com/
-Tulley BMW of Manchester,U.S,NH,16815,(603) 644-2691,170 Auto Center Rd,Manchester,03103,42.95056031730672, -71.43660189158052,https://www.tulleybmw.com/
-Tulley BMW of Nashua,U.S,NH,16815,(603) 888-5050,147 Daniel Webster Hwy,Nashua,03060,42.72430754163383, -71.44613856275436,https://www.tulleybmw.com/
-BMW of Stratham,U.S,NH,29461,(603) 772-0000,71 Portsmouth Ave,Stratham,03885,43.010916865211406, -70.91892926219941,https://www.bmwofstratham.com/
-Open Road BMW of Edison,U.S,NJ,56738,(732) 839-4500,731 Route 1 Edison,NJ,08817,40.50946221390325, -74.38657922236703,https://www.openroadbmwedison.com/
-Princeton BMW,U.S,NJ,42868,(609) 570-1520,3630 Quakerbridge Rd,Trenton,08619,40.260819942666124, -74.67740835861267,https://www.princetonbmw.com/
-Flemington BMW,U.S,NJ,23418,(908) 788-2691,216 US Highway 202,Flemington,08822,40.48796320644211, -74.86126854511076,https://www.flemingtonbmw.com/
+"Dreyer & Reinbold, Inc.",U.S,IN,27600,(317) 573-0222,96th St & Keystone Ave,Indianapolis,,39.92302463217601,-86.11376080336557,https://www.dreyerreinboldbmwnorth.com/
+BMW of Topeka,U.S,KS,41274,(785) 266-8480,3030 S Kansas Ave,Topeka,66611,39.01312999837535,-95.68125035738137,https://www.bmwtopeka.com/
+BMW of Wichita,U.S,KS,44503,(316) 779-2613,11000 E 13th St N,Wichita,67206,37.709364492463145,-97.20954354579716,https://www.bmwofwichita.com/
+Baron BMW,U.S,KS,31015,(913) 722-5100,9010 Shawnee Mission Pkwy,Merriam,66202,39.01628996898453,-94.69161815340829,https://www.baronbmw.com/
+BMW of Bowling Green,U.S,KY,50229,(270) 745-0001,325 Three Springs Rd,Bowling Green,42104,36.937147511252014,-86.42113794768098,https://www.bmwofbowlinggreen.com/
+BMW of Louisville,U.S,KY,43381,(502) 499-5080,4 Autocenter Dr,Louisville,40299,38.21245698944528,-85.53960591693865,https://www.bmwloiusville.com/
+Bluegrass BMW,U.S,KY,32923,(270) 444-0660,3300 Park Ave,Paducah,42001,37.08430476334768,-88.65063444397624,https://www.bluegrassbmw.com/
+Don Jacobs BMW,U.S,KY,86627,(859) 276-3546,2689 Nicholasville Rd,Lexington,40503,37.99836491930177,-84.52267066112641,https://www.donjacobsbmw.com/
+Walker BMW,U.S,LA,46550,(318) 445-6678,6655 Coliseum Blvd,Alexandria,71303,31.294709122197734,-92.5169350651835,https://www.walkerbmw.com/
+Orr BMW of Shreveport,U.S,LA,43764,(318) 629-1269,7560 E Kings Hwy,Shreveport,71105,32.44098168306356,-93.70934180369258,https://www.orrbmw.com/
+Brian Harris BMW,U.S,LA,76504,(225) 754-1200,12336 Airline Hwy,Baton Rouge,70817,30.386603961063294,-91.04437074979893,https://www.brianharrisautogroup.com/bmw
+Peake BMW,U.S,LA,20721,(504) 469-6165,2630 Veterans Blvd,Kenner,70062,30.00665299154554,-90.23100884611485,https://www.peakebmw.com/
+BMW of Lafayette,U.S,LA,46753,(337) 769-2600,1401 Surrey St,Lafayette,70501,30.155480450219216,-92.0915601902873,https://www.mossbmw.com/
+BMW of Rockland,U.S,MA,51008,(781) 982-4556,1040 Hingham St,Rockland,02370,42.16758042478267,-70.89908510140731,https://www.southshorebmw.com/
+BMW of Cape Cod,U.S,MA,36635,(888) 306-0995,500 Yarmouth Rd,Hyannis,02601,41.666192781621426,-70.27083719773393,https://www.bmwofcapecod.com/
+BMW of Lenox,U.S,MA,50201,(413) 443-4702,374 Pittsfield Rd,Lenox,01240,42.397227341176915,-73.26917046276532,https://www.bmwlenox.com/?utm_source=google&utm_medium=organic&utm_campaign=berkshire-bmw-pittsfield-sales
+BMW of West Springfield,U.S,MA,32111,(413) 301-9053,1712 Riverdale St,West Springfield,01089,42.150236627206695,-72.63221195538117,https://www.bmwofwestspringfield.com/
+Herb Chambers BMW,U.S,MA,34400,(617) 731-1700,1186 Commonwealth Ave,Boston,02134,42.35037780062538,-71.12794119954908,https://www.herbchambersbmw.com/
+BMW of Sudbury,U.S,MA,31026,(508) 903-5300,128 Boston Post Rd,Sudbury,01776,42.36396979387917,-71.39488584585021,https://www.bmwofsudbury.com/
+BMW of Shrewsbury,U.S,MA,46539,(508) 581-5500,770 Boston Turnpike,Shrewsbury,01545,42.277173774810514,-71.69362306092215,https://www.bmwofshrewsbury.com/
+BMW of Norwood,U.S,MA,51007,(781) 762-2691,918 Providence Hwy,Norwood,02062,42.18120023062368,-71.18835904928278,https://www.bmwofnorwood.com/
+BMW of Peabody,U.S,MA,10698,(978) 532-8300,221 Andover St,Peabody,01960,42.545937779327716,-70.94376890323747,https://www.bmwofpeabody.com/
+BMW of Bel Air,U.S,MD,51009,(443) 640-1000,716 Belair Rd,Bel Air,21014,39.52237098328812,-76.35919617085075,https://www.bmwofbelair.com/
+BMW of Annapolis,U.S,MD,32146,(410) 349-2509,25 Old Mill Bottom Rd N,Annapolis,21409,39.02368968408586,-76.47709273224355,https://www.bmwofannapolis.com/
+BMW of Owings Mills,U.S,MD,48289,(410) 902-8700,9702 Reisterstown Rd,Owings Mills,21117,39.40608290697748,-76.7611986187324,https://www.bmwofowingsmills.com/
+BMW of Catonsville,U.S,MD,40305,(410) 744-2000,6700 Baltimore National Pike,Baltimore,21228,39.29058985641942,-76.77027087640896,https://www.bmwofcatonsville.com/
+BMW of Annapolis,U.S,MD,32146,(410) 349-9312,25 Old Mill Bottom Rd N,Annapolis,21409,39.023656343761644,-76.47701763039446,https://www.bmwofannapolis.com/
+BMW of Towson,U.S,MD,51009,(667) 930-2458,700 Kenilworth Dr,Towson,21204,39.41091621352036,-76.61667202852713,https://www.bmwoftowson.com/
+BMW of Rockville,U.S,MD,50948,(301) 984-8899,1300 Rockville Pike,Rockville,20852,39.066912231501014,-77.12709504573473,https://www.bmwofrockville.com/
+Passport BMW,U.S,MD,35797,(301) 423-2700,4730 Auth Pl,Suitland,20746,38.82514154070267,-76.91921474389686,https://www.passportbmw.com/
+BMW of Silver Spring,U.S,MD,79100,(301) 890-3000,3211 Automobile Blvd,Silver Spring,20904,39.07884220052114,-76.94559837641891,https://www.bmwofsilverspring.com/
+BMW of Westbrook,U.S,ME,76472,(207) 854-3200,7 Saunders Way,Westbrook,04092,43.67464852770205,-70.33924294550916,https://www.bmwofwestbrook.com/
+BMW of Traverse City,U.S,MI,33540,(231) 922-2002,2801 N US Highway 31 S,Traverse City,49684,44.72900543811253,-85.64709437244126,https://www.bmwoftraversecity.com/
+BMW of Okemos,U.S,MI,29189,(517) 853-2600,2186 Jolly Rd,Okemos,48864,42.68240269864443,-84.45187663021714,https://www.bmwofokemos.com/
+BMW of Ann Arbor,U.S,MI,50336,(734) 663-3309,501 Auto Mall Dr,Ann Arbor,48103,42.287108181802424,-83.8211606572234,https://www.bmwofannarbor.com/
+BMW of Grand Blanc,U.S,MI,50888,(810) 695-4400,9099 Holly Rd,Grand Blanc,48439,42.900251757356656,-83.6303088050688,https://www.bmwofgrandblanc.com/
+Zeigler BMW of Kalamazoo,U.S,MI,96774,(269) 375-4500,4201 Stadium Dr,Kalamazoo,49008,42.27025866226109,-85.63967570426246,https://www.zeiglerbmw.com/
+BMW of Farmington Hills,U.S,MI,51049,(248) 306-6800,38700 Grand River Ave,Farmington Hills,48335,42.470624189830005,-83.42663270509038,https://www.bmwoffarmingtonhills.com/
+Sharpe BMW,U.S,MI,86862,(616) 452-5101,1010 28th St SE,Grand Rapids,49508,42.91252247262467,-85.64060566089024,https://www.sharpebmw.com/
+BMW of Rochester Hills,U.S,MI,50498,(248) 997-7700,45550 Dequindre Rd,Shelby Township,48317,42.62834740604816,-83.09015940138428,https://www.bmwofrochesterhills.com/
+BMW of Bloomfield Hills,U.S,MI,51106,(248) 642-6565,1845 S Telegraph Rd,Bloomfield Hills,48302,42.61359126503175,-83.30639711487827,https://www.bmwbloomfieldhills.com/
+BMW of Farmington Hills,U.S,MI,51049,(248) 473-8100,38700 Grand River Ave,Farmington Hills,48335,42.470640017513446,-83.42656833207687,https://www.bmwoffarmingtonhills.com/
+Park Place BMW,U.S,MN,21359,(507) 282-9468,1200 S Broadway,Rochester,55904,44.05381270250663,-92.4927582436406,https://www.parkplace-bmw.com/
+BMW of Minnetonka,U.S,MN,30821,(952) 303-7500,15802 Wayzata Blvd,Minnetonka,55391,44.972453582753985,-93.47930321660645,https://www.bmwofminnetonka.com/
+Motorwerks BMW,U.S,MN,30414,(952) 888-2700,1300 American Blvd W,Bloomington,55420,44.860687217211506,-93.29609770126994,https://www.motorwerksbmw.com/
+BMW of West St. Louis,U.S,MO,44013,(636) 227-5454,14417 Manchester Rd,Manchester,63011,38.593914967835964,-90.51735817644142,https://www.bmwofstlouis.com/
+BMW of Springfield,U.S,MO,20416,(417) 889-9200,3500 E Sunshine St,Springfield,65809,37.17992047523074,-93.22291561883455,https://www.bmwofspringfield.com/
+BMW of Kansas City South,U.S,MO,41681,(816) 501-2700,1200 W 104th St,Kansas City,64114,38.939043527842365,-94.60621471320694,https://www.bmwofkansascitysouth.com/
+BMW of Columbia,U.S,MO,26273,(573) 446-2691,1900 I-70 Dr SW,Columbia,65203,38.96617121842817,-92.36709804573944,https://www.bmwofcolumbia.com/
+BMW of Creve Coeur,U.S,MO,21181,(314) 301-1704,777 Decker Ln,Creve Coeur,63141,38.669824428138845,-90.44622481691765,https://www.plazabmw.com/
+Autohaus BMW of Maplewood,U.S,MO,24024,(314) 727-8870,3015 S Hanley Rd,St. Louis,63143,38.60965359431958,-90.33455184703492,https://www.autohausbmw.com/
+Galleria BMW,U.S,MS,43384,(228) 232-0333,11282 Mandal Pkwy,D'Iberville,39540,30.450473258429664,-88.89853460499297,https://www.galleriabmw.com/
+BMW of Jackson,U.S,MS,49543,(601) 354-2269,5320 I-55 N,Jackson,39211,32.30061758347772,-90.16507703616176,https://www.bmwofjackson.net/
+BMW of Meridian,U.S,MS,41053,(601) 483-8131,1115 N Frontage Rd,Meridian,39301,32.38048582553681,-88.68060092027343,https://www.bmwofmeridian.com/
+Valley Auto World BMW,U.S,NC,36752,(910) 867-7000,3822 Sycamore Dairy Rd,Fayetteville,28303,35.08032737145543,-78.94686941278042,https://www.valleyautoworldbmw.com/
+BMW of Wilmington,U.S,NC,42766,(910) 392-2700,4920 New Centre Dr,Wilmington,28403,34.24289760217089,-77.87910615328845,https://www.bmwofwilmington.com/
+Hendrick BMW,U.S,NC,66788,(866) 755-7302,6800 E Independence Blvd,Charlotte,28227,35.166165782719496,-80.74309349848299,https://www.hendrickbmw.com/
+Flow BMW,U.S,NC,15268,(336) 788-3333,2565 Peters Creek Pkwy,Winston-Salem,27127,36.060619888911376,-80.25762587041646,https://www.flowbmw.com/
+BMW of Southpoint,U.S,NC,26338,(919) 897-2137,225 Kentington Dr,Durham,27713,35.899316571968306,-78.94607114952953,https://www.bmwofsouthpoint.com/
+BMW of Greensboro,U.S,NC,51991,(336) 323-3900,3902 W Wendover Ave,Greensboro,27407,36.06049126233213,-79.87815714343073,https://www.bmwofgreensboro.com/
+BMW of Asheville,U.S,NC,33147,(828) 681-9900,1000 Ridgefield Blvd,Asheville,28806,35.480587338807936,-82.55358971091606,https://www.bmwofasheville.com/
+BMW of Kinston,U.S,NC,16378,(252) 522-3611,1053 Hwy 258 N,Kinston,28504,35.26516278246487,-77.6423791612631,https://www.salebmw.com/
+Leith BMW/BMW of Raleigh,U.S,NC,55200,(919) 876-5432,5603 Capital Blvd,Raleigh,27616,35.86336017426324,-78.5830145587808,https://www.leithbmw.com/
+Hendrick BMW Northlake,U.S,NC,66788,(704) 379-3100,10720 Northlake Auto Plaza Blvd,Charlotte,28269,35.36787023868703,-80.83064541647018,https://www.hendrickbmwnorthlake.com/
+BMW of Omaha,U.S,NE,61100,(402) 393-9700,14800 Branch St,Omaha,68154,41.26180510985503,-96.14521729905074,https://www.bmwofomaha.com/
+BMW of Lincoln,U.S,NE,23071,(402) 479-7500,6701 Telluride Dr,Lincoln,68521,40.879801983153605,-96.68397218557345,https://www.bmwoflincoln.com/
+Tulley BMW of Manchester,U.S,NH,16815,(603) 644-2691,170 Auto Center Rd,Manchester,03103,42.95056031730672,-71.43660189158052,https://www.tulleybmw.com/
+Tulley BMW of Nashua,U.S,NH,16815,(603) 888-5050,147 Daniel Webster Hwy,Nashua,03060,42.72430754163383,-71.44613856275436,https://www.tulleybmw.com/
+BMW of Stratham,U.S,NH,29461,(603) 772-0000,71 Portsmouth Ave,Stratham,03885,43.010916865211406,-70.91892926219941,https://www.bmwofstratham.com/
+Open Road BMW of Edison,U.S,NJ,56738,(732) 839-4500,731 Route 1 Edison,NJ,08817,40.50946221390325,-74.38657922236703,https://www.openroadbmwedison.com/
+Princeton BMW,U.S,NJ,42868,(609) 570-1520,3630 Quakerbridge Rd,Trenton,08619,40.260819942666124,-74.67740835861267,https://www.princetonbmw.com/
+Flemington BMW,U.S,NJ,23418,(908) 788-2691,216 US Highway 202,Flemington,08822,40.48796320644211,-74.86126854511076,https://www.flemingtonbmw.com/
 BMW of Bloomfield,U.S,NJ,26717,(973) 748-8200,425 Bloomfield Ave,Caldwell,07006,40.799700,-74.187200,https://www.bmwofbloomfield.com/
 Paul Miller BMW,U.S,NJ,22227,(973) 696-6060,1515 Route 23 South,Wayne,07470,40.889800,-74.258800,https://www.paulmillerbmw.com/
 Park Avenue BMW,U.S,NJ,68500,(201) 843-7900,530 Huyler St,South Hackensack,07606,40.856700,-74.061700,https://www.parkavebmw.com/
@@ -240,7 +242,7 @@ BMW of Tenafly,U.S,NJ,76350,(201) 568-9000,301 County Rd,Tenafly,07670,40.925800
 Santa Fe BMW,U.S,NM,48291,(505) 474-0066,2578 Camino Entrada,Santa Fe,87507,35.636400,-106.002700,https://www.santafebmw.com/
 Sandia BMW,U.S,NM,48401,(866) 428-9748,6001 Pan American Fwy NE,Albuquerque,87109,35.106900,-106.564800,https://www.sandiabmw.com/
 Bill Pearce BMW,U.S,NV,26419,(775) 826-2100,11555 S Virginia St,Reno,89511,39.493900,-119.797500,https://www.billpearcebmw.com/
-BMW of Las Vegas,U.S,NV,21294,(702) 570-0279,6900 W Sahara Ave,Las Vegas,89117,36.14525762090439, -115.24421646120912,https://www.bmwoflasvegas.com/
+BMW of Las Vegas,U.S,NV,21294,(702) 570-0279,6900 W Sahara Ave,Las Vegas,89117,36.14525762090439,-115.24421646120912,https://www.bmwoflasvegas.com/
 BMW of Henderson,U.S,NV,21294,(702) 570-0278,261 Auto Mall Dr,Henderson,89014,36.033500,-115.043900,https://www.bmwofhenderson.com/
 BMW of Greenwich-Mamaroneck,U.S,NY,40808,(914) 670-0011,110 Midland Ave,Port Chester,10573,40.949800,-73.732500,https://www.bmwofgreenwich.com/
 BMW of Brooklyn,U.S,NY,56000,(718) 759-5940,9326 4th Ave,Brooklyn,11209,40.696700,-73.969700,https://www.bmwofbrooklyn.com/
@@ -250,8 +252,8 @@ BMW of Bayside,U.S,NY,10695,(877) 244-9910,247-21 Northern Blvd,Douglaston,11362
 BMW of Buffalo,U.S,NY,52082,(716) 505-2100,8215 Main St,Williamsville,14221,42.991400,-78.823900,https://www.bmwofbuffalo.com/
 Rallye BMW,U.S,NY,69000,(516) 393-0000,1 Brush Hollow Rd,Westbury,11590,40.778000,-73.640600,https://www.rallyebmw.com/
 Wide World BMW,U.S,NY,25770,(845) 425-2600,125 E Route 59,Nanuet,10954,41.133900,-74.059200,https://www.wideworldbmw.com/
-Towne BMW Mini,U.S,NY,65775,(716) 466-2269,9258 Main St,Williamsville,14221,42.96457775664201, -78.68739108280988,https://www.bmwnyc.com/
-BMW of Manhattan,U.S,NY,65775,(212) 586-2269,555 W 57th St,New York,10019,40.764700,-73.993000,https://www.bmwbuffalo.com/
+Towne BMW Mini,U.S,NY,65775,(716) 466-2269,9258 Main St,Williamsville,14221,42.96457775664201,-78.68739108280988,https://www.bmwbuffalo.com/
+BMW of Manhattan,U.S,NY,65775,(212) 586-2269,555 W 57th St,New York,10019,40.764700,-73.993000,https://www.bmwnyc.com/
 BMW of South Albany,U.S,NY,43383,(518) 463-3141,617 Route 9W,Ravena,12143,42.595700,-73.759600,https://www.bmwofsouthalbany.com/
 BMW of Rochester,U.S,NY,34520,(585) 359-7373,4250 W Henrietta Rd,Rochester,14623,43.071600,-77.642900,https://www.bmwofrochester.com/
 Burdick BMW,U.S,NY,86854,(315) 459-6000,5947 E Circle Dr,Cicero,13039,43.152200,-76.220900,https://www.burdickbmw.com/
@@ -264,114 +266,117 @@ Habberstad BMW,U.S,NY,40800,(631) 271-7177,945 E Jericho Tpke,Huntington Station
 BMW of Southampton,U.S,NY,34521,(631) 283-0888,759 County Rd 39a,Southampton,11968,40.893800,-72.391100,https://www.bmwofsouthampton.com/
 Competition BMW of Smithtown,U.S,NY,22800,(631) 265-2208,599 Middle Country Rd,St James,11780,40.858700,-73.185800,https://www.competitionbmw.com/
 BMW of Mt. Kisco,U.S,NY,51826,(914) 614-0884,250 Kisco Ave,Mount Kisco,10549,41.207200,-73.726300,https://www.bmwofmountkisco.com/
-BMW of North Canton,U.S,OH,xxxx,(330) 952-8462,6461 Whipple Ave NW, North Canton,44720,40.875005812497065, -81.42351534232881,https://www.prestonbmw.com/
-Preston BMW,U.S,OH,20635,(330) 965-2766,7830 Market St,Boardman,44512,41.011463278019995, -80.66353875903334,https://www.prestonbmw.com/
-BMW Cincinnati North,U.S,OH,46631,(513) 782-2832,105 West Kemper Rd,Cincinnati,45246,39.286742459370174, -84.4709398995916,https://www.bmwofcincinnatinorth.com/
-BMW Of Cincinnati North,U.S,OH,46631,(513) 782-2832,105 West Kemper Rd,Cincinnati,45246,39.286742459370174, -84.4709398995916,https://www.bmwofcincinnatinorth.com/
-The BMW Store,U.S,OH,96717,(513) 271-8700,6131 Stewart Rd,Cincinnati,45227,39.17929728917766, -84.39585500144888,https://www.bmwstore.com/
-BMW of Westlake,U.S,OH,56357,(440) 845-9333,24690 Sperry Dr,Westlake,44145,41.4752699183254, -81.89392062091326,https://www.bmwofwestlake.com/
-BMW of North Canton,U.S,OH,96644,(330) 494-5588,6463 Whipple Ave NW,North Canton,44720,40.87501733381961, -81.42355215718767,https://www.bmwofnorthcanton.com
-Voss Village BMW,U.S,OH,66641,(937) 433-5111,650 Miamisburg Centerville Rd,Dayton,45459,39.627374148334226, -84.17465718978809,https://www.vossbmw.com/
-BMW of Akron,U.S,OH,46222,(330) 762-0791,500 W Exchange St,Akron,44302,41.08545014451162, -81.53714681855399,https://www.bmwakron.com/
+BMW of Mamaroneck,U.S,NY,xxxx,(914) 221-4426,236 W Boston Post Rd,Mamaroneck,10543,40.946952,-73.7346385,https://www.bmwofmamaroneck.com/
+BMW of North Canton,U.S,OH,xxxx,(330) 952-8462,6461 Whipple Ave NW,North Canton,44720,40.875005812497065,-81.42351534232881,https://www.prestonbmw.com/
+Preston BMW,U.S,OH,20635,(330) 965-2766,7830 Market St,Boardman,44512,41.011463278019995,-80.66353875903334,https://www.prestonbmw.com/
+BMW Cincinnati North,U.S,OH,46631,(513) 782-2832,105 West Kemper Rd,Cincinnati,45246,39.286742459370174,-84.4709398995916,https://www.bmwofcincinnatinorth.com/
+BMW Of Cincinnati North,U.S,OH,46631,(513) 782-2832,105 West Kemper Rd,Cincinnati,45246,39.286742459370174,-84.4709398995916,https://www.bmwofcincinnatinorth.com/
+The BMW Store,U.S,OH,96717,(513) 271-8700,6131 Stewart Rd,Cincinnati,45227,39.17929728917766,-84.39585500144888,https://www.bmwstore.com/
+BMW of Westlake,U.S,OH,56357,(440) 845-9333,24690 Sperry Dr,Westlake,44145,41.4752699183254,-81.89392062091326,https://www.bmwofwestlake.com/
+BMW of North Canton,U.S,OH,96644,(330) 494-5588,6463 Whipple Ave NW,North Canton,44720,40.87501733381961,-81.42355215718767,https://www.bmwofnorthcanton.com
+Voss Village BMW,U.S,OH,66641,(937) 433-5111,650 Miamisburg Centerville Rd,Dayton,45459,39.627374148334226,-84.17465718978809,https://www.vossbmw.com/
+BMW of Akron,U.S,OH,46222,(330) 762-0791,500 W Exchange St,Akron,44302,41.08545014451162,-81.53714681855399,https://www.bmwakron.com/
 BMW of Dayton,U.S,OH,31663,(937) 890-6200,7124 Poe Ave,Dayton,45414,39.882000,-84.202800,https://www.bmwofdayton.com/
-BMW of Toledo,U.S,OH,16345,(419) 842-7900,7600 W Central Ave,Toledo,43617,41.67494285874417, -83.72525677990168,https://www.bmwoftoledo.com/
-MAG BMW of Dublin,U.S,OH,25803,(614) 889-2571,6335 Perimeter Loop Rd,Dublin,43017,40.10033661189704, -83.14810665722501,https://www.magbmwofdublin.com/
-Kelly BMW,U.S,OH,46615,(614) 471-2277,7660 N High St,Columbus,43235,40.060971342935346, -82.90559205537465,https://www.kellybmw.com/
-BMW Cleveland,U.S,OH,95801,(440) 542-0600,6135 Kruse Dr,Solon,44139,41.39412494241877, -81.44186233203078,https://www.bmwcleveland.com/
-Classic BMW,U.S,OH,96499,(440) 585-9990,2571 Som Center Rd,Willoughby Hills,44094,41.59798217365784, -81.43965861852894,https://www.classicbmw.com/
-Jackie Cooper Imports,OK,35071,(866) 597-5676,939 W Memorial Rd,Oklahoma City,73114,35.61419097022297, -97.49454149815087,https://www.jackiecooperimports.com/
-Jackie Cooper BMW,OK,35071,(866) 597-5676,14145 N Broadway Ext,Edmond,73013,73114,35.61419097022297, -97.49454149815087,https://www.jackiecooperimports.com/
-BMW of Tulsa,U.S,OK,25786,(918) 663-4444,9702 S Memorial Dr,Tulsa,74133,36.02301861819586, -95.88745457460813,https://www.bmwoftulsa.com/
-Kuni BMW/BMW of Tigard,U.S,OR,36021,(503) 828-0952,10999 SW Canyon Rd,Beaverton,97005,45.448913779703645, -122.78469417415175,https://www.kunibmw.com/
-BMW of Eugene,U.S,OR,45332,(541) 342-1763,2100 Martin Luther King Jr Blvd,Eugene,97401,44.05910701098911, -123.07924203983167,https://www.bmwofeugene.com/
-BMW of Bend,U.S,OR,40807,(541) 382-1711,1000 SE Division St,Bend,97702,44.04015317047461, -121.3051335072921,https://www.bmwofbend.com/
-BMW Portland,U.S,OR,36459,(800) 226-7689,2001 SW Jefferson St,Portland,97201,45.51920234487886, -122.6953208127714,https://www.bmwportland.com/
-Medford BMW,U.S,OR,49962,(541) 774-8450,4600 Grumman Dr,Medford,97504,42.38120104839395, -122.85772288780159,https://www.medfordbmw.com/
-BMW of Salem,U.S,OR,39668,(503) 399-9541,2105 Lancaster Dr NE,Salem,97301,44.972562851917885, -123.01797052258756,https://www.bmwofsalem.com/
-BMW of Reading,U.S,PA,34753,(877) 866-6272,1015 Lancaster Ave,Reading,19607,40.314897505671205, -75.94352591303459,https://www.bmwofreading.com/
-Wyoming Valley BMW,U.S,PA,44721,(570) 287-1133,1470 Highway 315,Wilkes-Barre,18702,41.273628748245514, -75.8039706725124,https://www.wyomingvalleybmw.com/
-Otto's BMW,U.S,PA,67600,(866) 265-7073,1275 Wilmington Pike,West Chester,19382,45.34249203121331, -75.67167040299344,https://www.ottosbmw.com/
-Thompson BMW,U.S,PA,26776,(215) 340-3900,1800 E Lincoln Hwy,Doylestown,18901,40.32787148399482, -75.12994077864111,https://www.thompsonbmw.com/
-Faulkner BMW Lancaster,U.S,PA,43336,(717) 569-4269,1530 Manheim Pike,Lancaster,17601,40.07795357797808, -76.33934454558648,https://www.bmwoflancaster.com/
-Daniels BMW/BMW of ALLENSTOWN,U.S,PA,26200,(610) 820-2950,4600 Crackersport Rd,Allentown,18104,40.60042036221228, -75.56166402280816,https://www.danielsbmw.com/
-BMW of Williamsport,U.S,PA,48081,(570) 567-2021,2467 Old Lycoming Rd,Williamsport,17701,41.23471623175779, -76.81053662462958,https://www.bmwofwilliamsport.com/
-New Motors BMW,U.S,PA,46672,(814) 868-4805,8670 Peach St,Erie,16509,42.03587890719467, -80.06667825978305,https://www.newmotorsbmw.com/
-Apple BMW of York,U.S,PA,26713,(717) 845-6689,1370 Roosevelt Ave,York,17404,39.97780719316019, -76.75769651119845,https://www.applebmwofyork.com/
-BMW of Devon,U.S,PA,40713,(610) 687-9350,20 Lancaster Ave,Devon,19333,40.04814778299232, -75.4159982283915,https://www.bmwofdevon.com/
-BMW of the Main Line,U.S,PA,36640,(610) 668-2200,225 Bala Ave,Bala Cynwyd,19004,40.00584761484994, -75.23144275167277,https://www.bmwofthemainline.com/
-Sun Motor Cars BMW,U.S,PA,26700,(800) 470-8133,6691 Carlisle Pike,Mechanicsburg,17050,40.23978766208926, -77.04893551303823,https://www.sunmotorcarsbmw.com/
-Joel Confer BMW,U.S,PA,86732,(814) 237-5713,120 E Clinton Ave,State College,16803,40.8044804575742, -77.8814651590433,https://www.joelconferbmw.com/
-BMW of Fort Washington,U.S,PA,50644,(215) 643-3322,440 Pennsylvania Ave,Fort Washington,19034,40.13414492622749, -75.2068881014036,https://www.bmwoffortwashington.com/
-Laurel BMW of Pennsylvania,U.S,PA,66390,(814) 262-7028,1800 Bedford St,Johnstown,15902,40.595702577405504, -77.86417391874171,https://www.laurelbmwpa.com/
-Bobby Rahal BMW of South Hills,U.S,PA,26725,(724) 746-2600,2610 Washington Rd,Pittsburgh,15317,40.25532559085015, -80.15187916885722,https://www.bobbyrahalbmw.com/
-Sewickley BMW,U.S,PA,86327,(412) 741-6400,526 Ohio River Blvd,Sewickley,15143,40.535436019009886, -80.18422718233562,https://www.sewickleybmw.com/
-P & W BMW,U.S,PA,34910,(412) 682-0788,4801 Baum Blvd,Pittsburgh,15213,40.454776100501235, -79.94694130932328,https://www.pandwbmw.com/
-A & L BMW,U.S,PA,86813,(412) 373-6071,3780 William Penn Hwy,Monroeville,15146,40.43611532627708, -79.7842231130287,https://www.anlbmw.com/
-Tom Hesser BMW,U.S,PA,16734,(570) 343-1221,1001 N Washington Ave,Scranton,18509,41.418033509583644, -75.65334980504588,https://www.tomhesserbmw.com/
-Autogermana BMW,U.S,PR,10742,(787) 474-7000,Calle Calaf 107,San Juan,00918,18.422670319401515, -66.06705904219838,https://www.autogermanabmw.com/
-BMW of Warwick,U.S,RI,26703,(401) 824-2399,1515 Bald Hill Rd,Warwick,02886,41.699136610004935, -71.49761651667157,https://www.bmwofwarwick.com/
-BMW of Newport,U.S,RI,43006,(401) 847-9600,1215 W Main Rd,Middletown,02842,41.53239751100596, -71.29288918599157,https://www.bmwofnewport.com/
-BMW of Columbia,U.S,SC,31384,(803) 404-5400,250 Killian Commons Pkwy,Columbia,29203,34.126734824976374, -80.96055583659174,https://www.bmwofcolumbia.com/
-Century BMW,U.S,SC,21470,(864) 234-6437,2934 Laurens Rd,Greenville,29607,34.93535588841601, -81.99523699844437,https://www.century-bmw.com/
-Hilton Head BMW,U.S,SC,36634,(843) 815-1501,1230 Fording Island Rd,Bluffton,29910,32.248175007980585, -80.83535517291322,https://www.hiltonheadbmw.com/
-Rick Hendrick BMW Charleston,U.S,SC,46826,(843) 763-8403,1518 Savannah Hwy,Charleston,29407,32.78751986517915, -80.00763262315466,https://www.rickhendrickbmw.com/
-BMW of Florence,U.S,SC,36722,(843) 662-8711,2199 David H McLeod Blvd,Florence,29501,34.18809962129454, -79.81586694214596,https://www.bmwofflorence.com/
-BMW of Myrtle Beach,U.S,SC,47212,(843) 848-6800,9367 Highway 17 Bypass,Surfside Beach,29575,33.71366741608282, -78.90237453475659,https://www.bmwofmyrtlebeach.com/
-BMW of Sioux Falls,U.S,SD,35121,(866) 980-3526,1500 S Minnesota Ave,Sioux Falls,57105,43.54736739226609, -96.7768762589066,https://www.verneidebmw.com/
-Rick Hill BMW,U.S,TN,56892,(423) 246-7421,865 E Stone Dr,Kingsport,37660,36.55656585380216, -82.53878205553598,https://www.rickhillbmw.com/
-Roadshow BMW,U.S,TN,56802,(901) 365-2584,405 N Germantown Pkwy,Memphis,38018,35.13684734023272, -89.79715242861398,https://www.roadshowbmw.com/
-BMW of Nashville,U.S,TN,21234,(615) 850-4040,4040 Armory Oaks Dr,Nashville,37204,35.982867069552334, -86.80163777126046,https://www.bmwofnashville.com/
-BMW of Chattanooga,U.S,TN,21233,(423) 894-5660,6806 E Brainerd Rd,Chattanooga,37421,35.01530779798883, -85.18222799607864,https://www.bmwofchattanooga.com/
-Grayson BMW,U.S,TN,16694,(865) 693-4555,10671 Parkside Dr,Knoxville,37922,35.90186703160605, -84.13880662858095,https://www.graysonbmw.com/
-BMW of Beaumont,U.S,TX,21853,(409) 840-3585,1855 I-10,Beaumont,77701,30.058481522411945, -94.13445660050718,https://www.bmwofbeaumont.com/
-BMW of El Paso,U.S,TX,36270,(915) 778-9381,6318 Montana Ave,El Paso,79925,31.787865884973655, -106.40637380785016,https://www.bmwofelpaso.com/
-BMW of Wichita Falls,U.S,TX,50946,(940) 766-0293,315 Central Fwy,Wichita Falls,76306,33.889609677913, -98.48668029797822,https://www.bmwofwichitafalls.com/
-Autoplex BMW,U.S,TX,26840,(806) 359-2886,4200 S Georgia St,Amarillo,79110,35.22457457650306, -101.86957157258621,https://www.autoplexbmw.com/
-BMW of Plano/Sewell BMW of Plano,U.S,TX,50923,(214) 778-2600,6800 Dallas Pkwy,Plano,75024,33.06660472339776, -96.82098364033982,https://www.bmwofplano.com/
-BMW of Grapevine/Sewell BMW of Grapevine,U.S,TX,43786,(817) 912-4500,1111 E State Hwy 114,Grapevine,76051,32.92428979861601, -97.06215130965727,https://www.bmwofgrapevine.com/
-Autobahn Motorcars,U.S,TX,47993,(817) 336-0885,1111 University Dr,Fort Worth,76107,32.763683540185035, -97.35746835481405,https://www.shopautobahn.com/
-BMW of Austin,U.S,TX,26167,(512) 343-3590,7011 McNeil Dr,Austin,78729,30.435691534597556, -97.76181914414717,https://www.bmwofaustin.com/
-BMW of South Austin,U.S,TX,44235,(512) 438-7500,5501 S IH 35 Frontage Rd,Austin,78744,30.199087484459447, -97.76102553436867,https://www.bmwofsouthaustin.com/
-BMW of College Station,U.S,TX,43380,(979) 314-2000,3413 State Hwy 6 S,College Station,77845,30.592450790911915, -96.28741287297733,https://www.bmwofcollegestation.com/
-BMW of West Houston,U.S,TX,43775,(832) 772-9000,20822 Katy Fwy,Katy,77449,29.786689002259305, -95.73231786559839,https://www.bmwwest.com/
-BMW of Dallas,U.S,TX,26731,(972) 763-5528,6200 Lemmon Ave,Dallas,75209,32.83434519219413, -96.8290250017258,https://www.bmwofdallas.com/
-Momentum BMW,U.S,TX,26747,(713) 596-3100,10002 Southwest Fwy,Houston,77074,29.677472840636877, -95.54343722697898,https://www.momentumbmw.com/
-BMW of Houston North,U.S,TX,21471,(281) 775-4400,17730 North Fwy,Houston,77090,30.0247777056416, -95.42697648649045,https://www.bmwhoustonnorth.com/
-Advantage BMW Midtown,U.S,TX,28628,(713) 289-1200,1305 Gray St,Houston,77002,29.74731906567053, -95.36802934232057,https://www.advantagebmwhouston.com/
-BMW of Clear Lake,U.S,TX,51029,(281) 557-7000,15943 Gulf Fwy,Webster,77598,29.581704073671073, -95.17746720370326,https://www.bmwofclearlake.com/
-BMW of The Woodlands,U.S,TX,45289,(936) 271-3000,17830 Interstate 45 S,The Woodlands,77384,30.198833248842018, -95.45608318277947,https://www.bmwofthewoodlands.com/
-BMW of Temple,U.S,TX,42319,(254) 771-0128,1602 S General Bruce Dr,Temple,76504,31.076904865239825, -97.41796014412284,https://www.bmwoftemple.com/
-BMW of Arlington,U.S,TX,40304,(817) 436-5700,1105 E Lamar Blvd,Arlington,76011,32.765636656953156, -97.09436894405651,https://www.bmwofarlington.com/
-BMW of Lubbock,U.S,TX,50857,(806) 763-8041,6006 19th St,Lubbock,79407,33.57844009781629, -101.84772736307208,https://www.bmwLubbock.com/
-Bert Ogden BMW/BMW of Pharr,U.S,TX,13761,(956) 686-6666,3201 N 10th St,McAllen,78501,26.247217482922252, -98.17739475963904,https://www.bertogdenbmw.com/
-Cardenas BMW,U.S,TX,10022,(956) 425-2400,210 N Loop 499,Harlingen,78550,26.193058683846434, -97.66185243503533,https://www.cardenasbmw.com/
-BMW of Corpus Christi,U.S,TX,44812,(361) 991-5555,4225 S Staples St,Corpus Christi,78411,27.689465079729054, -97.33351363313277,https://www.bmwofcorpuschristi.com/
-BMW of Tyler,U.S,TX,43552,(903) 561-7049,2401 W Southwest Loop 323,Tyler,75701,32.30489556035373, -95.33057605201,https://www.bmwoftyler.com/
-BMW of San Antonio,U.S,TX,42164,(210) 732-7121,15507 W Interstate 10,San Antonio,78249,29.584163989056698, -98.59543385026168,https://www.bmwofsanantonio.com/
-BMW of the Permian Basin,U.S,TX,45533,(432) 522-5900,5715 Andrews Hwy,Midland,79706,31.99255826780256, -102.16918243905656,https://www.bmwofthepermianbasin.com/
-BMW of Murray,U.S,UT,55806,(801) 262-2479,4735 State St,Murray,84107,40.66977146098504, -111.88744283259223,https://www.bmwofmurray.com/
-BMW of Pleasant Grove,U.S,UT,55808,(801) 443-2000,2111 W Grove Pkwy,Pleasant Grove,84062,40.35235269076536, -111.76991881118039,https://www.bmwofpleasantgrove.com/
-Richmond BMW South,U.S,VA,21608,(804) 897-2200,8710 Midlothian Tpke,Richmond,23235,37.63406081891835, -77.54100329411106,https://www.richmondbmw.com/
-Checkered Flag BMW,U.S,VA,25244,(757) 490-1111,5225 Virginia Beach Blvd,Virginia Beach,23462,36.847610299167926, -76.16210925922762,https://www.checkeredflagbmw.com/
-Richmond BMW Midlothian,U.S,VA,21608,(804) 346-0812,8710 W Broad St,Richmond,23294,37.505029173531724, -77.62256799041243,https://www.richmondbmwmidlothian.com/
-Casey BMW,U.S,VA,56592,(757) 514-8496,12861 Jefferson Ave,Newport News,23608,37.145398968784285, -76.52633052852602,https://www.caseybmw.com/
-BMW of Lynchburg,U.S,VA,39741,(434) 385-6226,2643 Lakeside Dr,Lynchburg,24501,37.39407219631894, -79.23049904385898,https://www.bmwoflynchburg.com/
-BMW of Roanoke,U.S,VA,51637,(540) 342-3733,2824 Franklin Rd SW,Roanoke,24014,37.310080472500665, -80.00702325550238,https://www.bmwofroanoke.com/
-BMW of Alexandria,U.S,VA,36771,(703) 684-8500,499 S Pickett St,Alexandria,22304,38.808456561128374, -77.12856179776168,https://www.bmwofalexandria.com/
-BMW of Charlottesville,U.S,VA,50887,(434) 327-5378,1280 Seminole Trail,Charlottesville,22901,38.033401083835365, -78.4515495861578,https://www.bmwofcharlottesville.com/
-BMW of Sterling,U.S,VA,49851,(571) 933-8222,21826 Auto World Cir,Sterling,20166,39.01223111825904, -77.43905841494859,https://www.bmwofsterling.com/
-BMW of Fairfax,U.S,VA,22006,(703) 560-2300,8427 Lee Hwy,Fairfax,22031,38.87261553964169, -77.23725854678148,https://www.bmwoffairfax.com/
-The Automaster,U.S,VT,16718,(802) 985-8411,3328 Shelburne Rd,Shelburne,05482,44.52818504213416, -72.90722781711081,https://www.theautomasterbmw.com/
-BMW of Bellevue,U.S,WA,10732,(425) 243-5201,13424 NE 20th St,Bellevue,98005,47.630868156994914, -122.18160181821433,https://www.bmwbellevue.com/
-BMW Northwest/Northwest BMW,U.S,WA,46038,(866) 529-3254,4011 20th St E,Fife,98424,47.239674017871025, -122.37403131876178,https://www.bmwnorthwest.com/
-BMW Seattle,U.S,WA,24336,(206) 328-8787,1002 Airport Way S,Seattle,98134,47.594007936247316, -122.32409142615148,https://www.bmwseattle.com/
-BMW of Spokane,U.S,WA,21613,(509) 458-3288,215 E Montgomery Ave,Spokane,99207,47.679001665936276, -117.40727661265488,https://www.bmwofspokane.com/
-BMW of Tri-Cities,U.S,WA,42277,(509) 943-9839,955 Aaron Dr,Richland,99352,46.26015868213421, -119.28058702807601,https://www.bmwtricities.com/
-Enterprise BMW,U.S,WI,86302,(920) 749-2020,3000 N Victory Ln,Appleton,54913,44.29063930930276, -88.46949456865568,https://www.enterprisebmw.com/
-BMW of Madison,U.S,WI,63766,(608) 443-3900,320 W Beltline Hwy,Madison,53713,43.040246426952066, -89.3832659803594,https://www.bmwofmadison.com/
-International Autos,U.S,WI,20133,(414) 543-3000,2400 S 108th St,West Allis,53227,43.04744582728766, -88.03520195620024,https://www.internationalautosbmw.com/
-BMW of Milwaukee North/Concours BMW,U.S,WI,43872,(414) 290-4200,5990 N Green Bay Ave,Milwaukee,53209,43.12582003704642, -87.93415332823982,https://www.bmwofmilwaukeenorth.com/
-Moses BMW,U.S,WV,15673,(304) 722-4900,401 Maccorkle Ave,South Charleston,25309,38.51752223056189, -81.80202442861466,https://www.mosesbmw.com/
+BMW of Toledo,U.S,OH,16345,(419) 842-7900,7600 W Central Ave,Toledo,43617,41.67494285874417,-83.72525677990168,https://www.bmwoftoledo.com/
+MAG BMW of Dublin,U.S,OH,25803,(614) 889-2571,6335 Perimeter Loop Rd,Dublin,43017,40.10033661189704,-83.14810665722501,https://www.magbmwofdublin.com/
+Kelly BMW,U.S,OH,46615,(614) 471-2277,7660 N High St,Columbus,43235,40.060971342935346,-82.90559205537465,https://www.kellybmw.com/
+BMW Cleveland,U.S,OH,95801,(440) 542-0600,6135 Kruse Dr,Solon,44139,41.39412494241877,-81.44186233203078,https://www.bmwcleveland.com/
+Classic BMW,U.S,OH,96499,(440) 585-9990,2571 Som Center Rd,Willoughby Hills,44094,41.59798217365784,-81.43965861852894,https://www.classicbmw.com/
+Jackie Cooper Imports,U.S,OK,35071,(866) 597-5676,939 W Memorial Rd,Oklahoma City,73114,35.614295635083856,-97.49454149815087,https://www.jackiecooperimports.com/
+Jackie Cooper BMW,U.S,OK,35071,(866) 597-5676,14145 N Broadway Ext,Edmond,73013,35.614295635083856,-97.49454149815087,https://cooperbmw.com/
+BMW of Tulsa,U.S,OK,25786,(918) 663-4444,9702 S Memorial Dr,Tulsa,74133,36.02301861819586,-95.88745457460813,https://www.bmwoftulsa.com/
+Kuni BMW/BMW of Tigard,U.S,OR,36021,(503) 828-0952,10999 SW Canyon Rd,Beaverton,97005,45.448913779703645,-122.78469417415175,https://www.kunibmw.com/
+BMW of Eugene,U.S,OR,45332,(541) 342-1763,2100 Martin Luther King Jr Blvd,Eugene,97401,44.05910701098911,-123.07924203983167,https://www.bmwofeugene.com/
+BMW of Bend,U.S,OR,40807,(541) 382-1711,1000 SE Division St,Bend,97702,44.04015317047461,-121.3051335072921,https://www.bmwofbend.com/
+BMW Portland,U.S,OR,36459,(800) 226-7689,2001 SW Jefferson St,Portland,97201,45.51920234487886,-122.6953208127714,https://www.bmwportland.com/
+Medford BMW,U.S,OR,49962,(541) 774-8450,4600 Grumman Dr,Medford,97504,42.38120104839395,-122.85772288780159,https://www.medfordbmw.com/
+BMW of Salem,U.S,OR,39668,(503) 399-9541,2105 Lancaster Dr NE,Salem,97301,44.972562851917885,-123.01797052258756,https://www.bmwofsalem.com/
+BMW of Reading,U.S,PA,34753,(877) 866-6272,1015 Lancaster Ave,Reading,19607,40.314897505671205,-75.94352591303459,https://www.bmwofreading.com/
+Wyoming Valley BMW,U.S,PA,44721,(570) 287-1133,1470 Highway 315,Wilkes-Barre,18702,41.273628748245514,-75.8039706725124,https://www.wyomingvalleybmw.com/
+Otto's BMW,U.S,PA,67600,(866) 265-7073,1275 Wilmington Pike,West Chester,19382,45.34249203121331,-75.67167040299344,https://www.ottosbmw.com/
+Thompson BMW,U.S,PA,26776,(215) 340-3900,1800 E Lincoln Hwy,Doylestown,18901,40.32787148399482,-75.12994077864111,https://www.thompsonbmw.com/
+Faulkner BMW Lancaster,U.S,PA,43336,(717) 569-4269,1530 Manheim Pike,Lancaster,17601,40.07795357797808,-76.33934454558648,https://www.bmwoflancaster.com/
+Daniels BMW/BMW of ALLENSTOWN,U.S,PA,26200,(610) 820-2950,4600 Crackersport Rd,Allentown,18104,40.60042036221228,-75.56166402280816,https://www.danielsbmw.com/
+BMW of Williamsport,U.S,PA,48081,(570) 567-2021,2467 Old Lycoming Rd,Williamsport,17701,41.23471623175779,-76.81053662462958,https://www.bmwofwilliamsport.com/
+New Motors BMW,U.S,PA,46672,(814) 868-4805,8670 Peach St,Erie,16509,42.03587890719467,-80.06667825978305,https://www.newmotorsbmw.com/
+Apple BMW of York,U.S,PA,26713,(717) 845-6689,1370 Roosevelt Ave,York,17404,39.97780719316019,-76.75769651119845,https://www.applebmwofyork.com/
+BMW of Devon,U.S,PA,40713,(610) 687-9350,20 Lancaster Ave,Devon,19333,40.04814778299232,-75.4159982283915,https://www.bmwofdevon.com/
+BMW of the Main Line,U.S,PA,36640,(610) 668-2200,225 Bala Ave,Bala Cynwyd,19004,40.00584761484994,-75.23144275167277,https://www.bmwofthemainline.com/
+Sun Motor Cars BMW,U.S,PA,26700,(800) 470-8133,6691 Carlisle Pike,Mechanicsburg,17050,40.23978766208926,-77.04893551303823,https://www.sunmotorcarsbmw.com/
+Joel Confer BMW,U.S,PA,86732,(814) 237-5713,120 E Clinton Ave,State College,16803,40.8044804575742,-77.8814651590433,https://www.joelconferbmw.com/
+BMW of Fort Washington,U.S,PA,50644,(215) 643-3322,440 Pennsylvania Ave,Fort Washington,19034,40.13414492622749,-75.2068881014036,https://www.bmwoffortwashington.com/
+Laurel BMW of Pennsylvania,U.S,PA,66390,(814) 262-7028,1800 Bedford St,Johnstown,15902,40.595702577405504,-77.86417391874171,https://www.laurelbmwpa.com/
+Bobby Rahal BMW of South Hills,U.S,PA,26725,(724) 746-2600,2610 Washington Rd,Pittsburgh,15317,40.25532559085015,-80.15187916885722,https://www.bobbyrahalbmw.com/
+Sewickley BMW,U.S,PA,86327,(412) 741-6400,526 Ohio River Blvd,Sewickley,15143,40.535436019009886,-80.18422718233562,https://www.sewickleybmw.com/
+P & W BMW,U.S,PA,34910,(412) 682-0788,4801 Baum Blvd,Pittsburgh,15213,40.454776100501235,-79.94694130932328,https://www.pandwbmw.com/
+A & L BMW,U.S,PA,86813,(412) 373-6071,3780 William Penn Hwy,Monroeville,15146,40.43611532627708,-79.7842231130287,https://www.anlbmw.com/
+Tom Hesser BMW,U.S,PA,16734,(570) 343-1221,1001 N Washington Ave,Scranton,18509,41.418033509583644,-75.65334980504588,https://www.tomhesserbmw.com/
+Autogermana BMW,U.S,PR,10742,(787) 474-7000,Calle Calaf 107,San Juan,00918,18.422670319401515,-66.06705904219838,https://www.autogermanabmw.com/
+BMW of Warwick,U.S,RI,26703,(401) 824-2399,1515 Bald Hill Rd,Warwick,02886,41.699136610004935,-71.49761651667157,https://www.bmwofwarwick.com/
+BMW of Newport,U.S,RI,43006,(401) 847-9600,1215 W Main Rd,Middletown,02842,41.53239751100596,-71.29288918599157,https://www.bmwofnewport.com/
+BMW of Columbia,U.S,SC,31384,(803) 404-5400,250 Killian Commons Pkwy,Columbia,29203,34.126734824976374,-80.96055583659174,https://www.bmwofcolumbia.com/
+Century BMW,U.S,SC,21470,(864) 234-6437,2934 Laurens Rd,Greenville,29607,34.93535588841601,-81.99523699844437,https://www.century-bmw.com/
+Hilton Head BMW,U.S,SC,36634,(843) 815-1501,1230 Fording Island Rd,Bluffton,29910,32.248175007980585,-80.83535517291322,https://www.hiltonheadbmw.com/
+Rick Hendrick BMW Charleston,U.S,SC,46826,(843) 763-8403,1518 Savannah Hwy,Charleston,29407,32.78751986517915,-80.00763262315466,https://www.rickhendrickbmw.com/
+BMW of Florence,U.S,SC,36722,(843) 662-8711,2199 David H McLeod Blvd,Florence,29501,34.18809962129454,-79.81586694214596,https://www.bmwofflorence.com/
+BMW of Myrtle Beach,U.S,SC,47212,(843) 848-6800,9367 Highway 17 Bypass,Surfside Beach,29575,33.71366741608282,-78.90237453475659,https://www.bmwofmyrtlebeach.com/
+BMW of Sioux Falls,U.S,SD,35121,(866) 980-3526,1500 S Minnesota Ave,Sioux Falls,57105,43.54736739226609,-96.7768762589066,https://www.verneidebmw.com/
+Rick Hill BMW,U.S,TN,56892,(423) 246-7421,865 E Stone Dr,Kingsport,37660,36.55656585380216,-82.53878205553598,https://www.rickhillbmw.com/
+Roadshow BMW,U.S,TN,56802,(901) 365-2584,405 N Germantown Pkwy,Memphis,38018,35.13684734023272,-89.79715242861398,https://www.roadshowbmw.com/
+BMW of Nashville,U.S,TN,21234,(615) 850-4040,4040 Armory Oaks Dr,Nashville,37204,35.982867069552334,-86.80163777126046,https://www.bmwofnashville.com/
+BMW of Chattanooga,U.S,TN,21233,(423) 894-5660,6806 E Brainerd Rd,Chattanooga,37421,35.01530779798883,-85.18222799607864,https://www.bmwofchattanooga.com/
+Grayson BMW,U.S,TN,16694,(865) 693-4555,10671 Parkside Dr,Knoxville,37922,35.90186703160605,-84.13880662858095,https://www.graysonbmw.com/
+BMW of Beaumont,U.S,TX,21853,(409) 840-3585,1855 I-10,Beaumont,77701,30.058481522411945,-94.13445660050718,https://www.bmwofbeaumont.com/
+BMW of El Paso,U.S,TX,36270,(915) 778-9381,6318 Montana Ave,El Paso,79925,31.787865884973655,-106.40637380785016,https://www.bmwofelpaso.com/
+BMW of Wichita Falls,U.S,TX,50946,(940) 766-0293,315 Central Fwy,Wichita Falls,76306,33.889609677913,-98.48668029797822,https://www.bmwofwichitafalls.com/
+Autoplex BMW,U.S,TX,26840,(806) 359-2886,4200 S Georgia St,Amarillo,79110,35.22457457650306,-101.86957157258621,https://www.autoplexbmw.com/
+BMW of Plano/Sewell BMW of Plano,U.S,TX,50923,(214) 778-2600,6800 Dallas Pkwy,Plano,75024,33.06660472339776,-96.82098364033982,https://www.bmwofplano.com/
+BMW of Grapevine/Sewell BMW of Grapevine,U.S,TX,43786,(817) 912-4500,1111 E State Hwy 114,Grapevine,76051,32.92428979861601,-97.06215130965727,https://www.bmwofgrapevine.com/
+Autobahn Motorcars,U.S,TX,47993,(817) 336-0885,1111 University Dr,Fort Worth,76107,32.763683540185035,-97.35746835481405,https://www.shopautobahn.com/
+BMW of Austin,U.S,TX,26167,(512) 343-3590,7011 McNeil Dr,Austin,78729,30.435691534597556,-97.76181914414717,https://www.bmwofaustin.com/
+BMW of South Austin,U.S,TX,44235,(512) 438-7500,5501 S IH 35 Frontage Rd,Austin,78744,30.199087484459447,-97.76102553436867,https://www.bmwofsouthaustin.com/
+BMW of College Station,U.S,TX,43380,(979) 314-2000,3413 State Hwy 6 S,College Station,77845,30.592450790911915,-96.28741287297733,https://www.bmwofcollegestation.com/
+BMW of West Houston,U.S,TX,43775,(832) 772-9000,20822 Katy Fwy,Katy,77449,29.786689002259305,-95.73231786559839,https://www.bmwwest.com/
+BMW of Dallas,U.S,TX,26731,(972) 763-5528,6200 Lemmon Ave,Dallas,75209,32.83434519219413,-96.8290250017258,https://www.bmwofdallas.com/
+Momentum BMW,U.S,TX,26747,(713) 596-3100,10002 Southwest Fwy,Houston,77074,29.677472840636877,-95.54343722697898,https://www.momentumbmw.com/
+BMW of Houston North,U.S,TX,21471,(281) 775-4400,17730 North Fwy,Houston,77090,30.0247777056416,-95.42697648649045,https://www.bmwhoustonnorth.com/
+Advantage BMW Midtown,U.S,TX,28628,(713) 289-1200,1305 Gray St,Houston,77002,29.74731906567053,-95.36802934232057,https://www.advantagebmwhouston.com/
+BMW of Clear Lake,U.S,TX,51029,(281) 557-7000,15943 Gulf Fwy,Webster,77598,29.581704073671073,-95.17746720370326,https://www.bmwofclearlake.com/
+BMW of The Woodlands,U.S,TX,45289,(936) 271-3000,17830 Interstate 45 S,The Woodlands,77384,30.198833248842018,-95.45608318277947,https://www.bmwofthewoodlands.com/
+BMW of Temple,U.S,TX,42319,(254) 771-0128,1602 S General Bruce Dr,Temple,76504,31.076904865239825,-97.41796014412284,https://www.bmwoftemple.com/
+BMW of Arlington,U.S,TX,40304,(817) 436-5700,1105 E Lamar Blvd,Arlington,76011,32.765636656953156,-97.09436894405651,https://www.bmwofarlington.com/
+BMW of Lubbock,U.S,TX,50857,(806) 763-8041,6006 19th St,Lubbock,79407,33.57844009781629,-101.84772736307208,https://www.bmwLubbock.com/
+Bert Ogden BMW/BMW of Pharr,U.S,TX,13761,(956) 686-6666,3201 N 10th St,McAllen,78501,26.247217482922252,-98.17739475963904,https://www.bertogdenbmw.com/
+Cardenas BMW,U.S,TX,10022,(956) 425-2400,210 N Loop 499,Harlingen,78550,26.193058683846434,-97.66185243503533,https://www.cardenasbmw.com/
+BMW of Corpus Christi,U.S,TX,44812,(361) 991-5555,4225 S Staples St,Corpus Christi,78411,27.689465079729054,-97.33351363313277,https://www.bmwofcorpuschristi.com/
+BMW of Tyler,U.S,TX,43552,(903) 561-7049,2401 W Southwest Loop 323,Tyler,75701,32.30489556035373,-95.33057605201,https://www.bmwoftyler.com/
+BMW of San Antonio,U.S,TX,42164,(210) 732-7121,15507 W Interstate 10,San Antonio,78249,29.584163989056698,-98.59543385026168,https://www.bmwofsanantonio.com/
+BMW of the Permian Basin,U.S,TX,45533,(432) 522-5900,5715 Andrews Hwy,Midland,79706,31.99255826780256,-102.16918243905656,https://www.bmwofthepermianbasin.com/
+BMW of McKinney,U.S,TX,xxxx,(469) 885-9187,2601 N Central Expy,McKinney,75071,33.226829528808594,-96.6365966796875,
+BMW of Murray,U.S,UT,55806,(801) 262-2479,4735 State St,Murray,84107,40.66977146098504,-111.88744283259223,https://www.bmwofmurray.com/
+BMW of Pleasant Grove,U.S,UT,55808,(801) 443-2000,2111 W Grove Pkwy,Pleasant Grove,84062,40.35235269076536,-111.76991881118039,https://www.bmwofpleasantgrove.com/
+Richmond BMW South,U.S,VA,21608,(804) 897-2200,8710 Midlothian Tpke,Richmond,23235,37.63406081891835,-77.54100329411106,https://www.richmondbmw.com/
+Checkered Flag BMW,U.S,VA,25244,(757) 490-1111,5225 Virginia Beach Blvd,Virginia Beach,23462,36.847610299167926,-76.16210925922762,https://www.checkeredflagbmw.com/
+Richmond BMW Midlothian,U.S,VA,21608,(804) 346-0812,8710 W Broad St,Richmond,23294,37.505029173531724,-77.62256799041243,https://www.richmondbmwmidlothian.com/
+Casey BMW,U.S,VA,56592,(757) 514-8496,12861 Jefferson Ave,Newport News,23608,37.145398968784285,-76.52633052852602,https://www.caseybmw.com/
+BMW of Lynchburg,U.S,VA,39741,(434) 385-6226,2643 Lakeside Dr,Lynchburg,24501,37.39407219631894,-79.23049904385898,https://www.bmwoflynchburg.com/
+BMW of Roanoke,U.S,VA,51637,(540) 342-3733,2824 Franklin Rd SW,Roanoke,24014,37.310080472500665,-80.00702325550238,https://www.bmwofroanoke.com/
+BMW of Alexandria,U.S,VA,36771,(703) 684-8500,499 S Pickett St,Alexandria,22304,38.808456561128374,-77.12856179776168,https://www.bmwofalexandria.com/
+BMW of Charlottesville,U.S,VA,50887,(434) 327-5378,1280 Seminole Trail,Charlottesville,22901,38.033401083835365,-78.4515495861578,https://www.bmwofcharlottesville.com/
+BMW of Sterling,U.S,VA,49851,(571) 933-8222,21826 Auto World Cir,Sterling,20166,39.01223111825904,-77.43905841494859,https://www.bmwofsterling.com/
+BMW of Fairfax,U.S,VA,22006,(703) 560-2300,8427 Lee Hwy,Fairfax,22031,38.87261553964169,-77.23725854678148,https://www.bmwoffairfax.com/
+The Automaster,U.S,VT,16718,(802) 985-8411,3328 Shelburne Rd,Shelburne,05482,44.52818504213416,-72.90722781711081,https://www.theautomasterbmw.com/
+BMW of Bellevue,U.S,WA,10732,(425) 243-5201,13424 NE 20th St,Bellevue,98005,47.630868156994914,-122.18160181821433,https://www.bmwbellevue.com/
+BMW Northwest/Northwest BMW,U.S,WA,46038,(866) 529-3254,4011 20th St E,Fife,98424,47.239674017871025,-122.37403131876178,https://www.bmwnorthwest.com/
+BMW Seattle,U.S,WA,24336,(206) 328-8787,1002 Airport Way S,Seattle,98134,47.594007936247316,-122.32409142615148,https://www.bmwseattle.com/
+BMW of Spokane,U.S,WA,21613,(509) 458-3288,215 E Montgomery Ave,Spokane,99207,47.679001665936276,-117.40727661265488,https://www.bmwofspokane.com/
+BMW of Tri-Cities,U.S,WA,42277,(509) 943-9839,955 Aaron Dr,Richland,99352,46.26015868213421,-119.28058702807601,https://www.bmwtricities.com/
+Enterprise BMW,U.S,WI,86302,(920) 749-2020,3000 N Victory Ln,Appleton,54913,44.29063930930276,-88.46949456865568,https://www.enterprisebmw.com/
+BMW of Madison,U.S,WI,63766,(608) 443-3900,320 W Beltline Hwy,Madison,53713,43.040246426952066,-89.3832659803594,https://www.bmwofmadison.com/
+International Autos,U.S,WI,20133,(414) 543-3000,2400 S 108th St,West Allis,53227,43.04744582728766,-88.03520195620024,https://www.internationalautosbmw.com/
+BMW of Milwaukee North/Concours BMW,U.S,WI,43872,(414) 290-4200,5990 N Green Bay Ave,Milwaukee,53209,43.12582003704642,-87.93415332823982,https://www.bmwofmilwaukeenorth.com/
+BMW of Appleton,U.S,WI,xxxx,(800) 630-1214,3002 Victory Lane,Appleton,54913,,,https://www.bergstromauto.com/BMW
+Moses BMW,U.S,WV,15673,(304) 722-4900,401 Maccorkle Ave,South Charleston,25309,38.51752223056189,-81.80202442861466,https://www.mosesbmw.com/
 "Birchwood BMW, CAN",Canada,MB,XXXX,(204) 452-7799,45-3965 Portage Ave,Winnipeg,R3K 2H4,49.88300041897208,-97.32895917602367,https://www.birchwoodbmw.ca/
 "Waterloo BMW/BMW Grand River, CAN",Canada,ON,XXXX,(519) 747-0269,583 Colby Dr,Waterloo,N2V 1A1,43.478680774711535,-80.42584467848484,https://www.bmwofwaterloo.ca/
 "BMW Langley, CAN",Canada,BC,35892,(604) 533-0269,6025 Collection Dr,Langley,V3A 0C2,49.112254548496075,-122.64856879855725,https://www.bmwlangley.ca/
@@ -400,23 +405,13 @@ Moses BMW,U.S,WV,15673,(304) 722-4900,401 Maccorkle Ave,South Charleston,25309,3
 "BMW Regina, CAN",Canada,SK,XXXX,(306) 525-4269,1001 Broad St,Regina,S4R 8H5,50.445200,-104.618900,https://www.bmwregina.ca/
 "BMW Victoria, CAN",Canada,BC,XXXX,250-995-9250,95 Esquimalt Rd,Victoria,V9A 3K8,48.432000,-123.371000,https://www.bmwvictoria.ca/
 "BMW Nanaimo, CAN",Canada,BC,XXXX,250-585-6959,2470 Kenworth Rd,Nanaimo,V9T 3Y3,49.187000,-123.950000,https://www.bmwnanaimo.ca/
-BMW Ísland – BL ehf,IS,XXXX,(354) 525-8000,Kauptún 3,Garðabær,210,64.125042,-21.839102,https://www.bmw.is/is/index.html
-U.K
-Snows BMW Portsmouth,England,12345,(023) 9424 9233,50.819800,-1.087600,https://www.snowsbmw.com
-Halliwell Jones Wilmslow BMW,England,12346,(01625) 684717,53.352700,-2.234700,https://www.halliwelljonesbmw.co.uk
-Group 1 Borehamwood BMW,England,12347,(020) 8033 7349,51.672400,-0.270100,https://www.group1bmw.co.uk
-Scottland
-Douglas Park BMW Edinburgh,Scotland,XXXX,(0131) 573 8718,55.9311,-3.0978,https://www.parks.uk.com
-Arnold Clark Glasgow BMW,Scotland,XXXX,(0141) 376 7301,55.8609,-4.2514,https://www.arnoldclark.com
-John Clark BMW Aberdeen,Scotland,XXXX,(01224) 952966,57.1497,-2.0943,https://www.john-clark.co.uk
-IRELAND
-Joe Duffy BMW Dublin,Ireland,XXXX,(01) 864-7777,53.3736,-6.2420,https://www.joeduffy.ie
-Colm Quinn BMW Athlone,Ireland,XXXX,(090) 646-5888,53.4189,-7.9407,https://www.colmquinnbmw.ie
-Martin Reilly BMW,Tipperary,Ireland,XXXX,(0XX) XXXXXXX,52.3742,-7.9337,https://www.bmw.ie
-SPAIN
-
-FRANCE
-
-
-"""
-"
+BMW Ísland – BL ehf,Iceland,IS,XXXX,(354) 525-8000,Kauptún 3,Garðabær,210,64.125042,-21.839102,https://www.bmw.is/is/index.html
+Snows BMW Portsmouth,United Kingdom,England,12345,(023) 9424 9233,,,,50.819800,-1.087600,https://www.snowsbmw.com
+Halliwell Jones Wilmslow BMW,United Kingdom,England,12346,(01625) 684717,,,,53.352700,-2.234700,https://www.halliwelljonesbmw.co.uk
+Group 1 Borehamwood BMW,United Kingdom,England,12347,(020) 8033 7349,,,,51.672400,-0.270100,https://www.group1bmw.co.uk
+Douglas Park BMW Edinburgh,United Kingdom,Scotland,XXXX,(0131) 573 8718,,,,55.9311,-3.0978,https://www.parks.uk.com
+Arnold Clark Glasgow BMW,United Kingdom,Scotland,XXXX,(0141) 376 7301,,,,55.8609,-4.2514,https://www.arnoldclark.com
+John Clark BMW Aberdeen,United Kingdom,Scotland,XXXX,(01224) 952966,,,,57.1497,-2.0943,https://www.john-clark.co.uk
+Joe Duffy BMW Dublin,Ireland,Ireland,XXXX,(01) 864-7777,,,,53.3736,-6.2420,https://www.joeduffy.ie
+Colm Quinn BMW Athlone,Ireland,Ireland,XXXX,(090) 646-5888,,,,53.4189,-7.9407,https://www.colmquinnbmw.ie
+Martin Reilly BMW,Ireland,Tipperary,XXXX,(0XX) XXXXXXX,,,,52.3742,-7.9337,https://www.bmw.ie
